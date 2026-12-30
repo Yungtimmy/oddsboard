@@ -12,14 +12,17 @@ function receiptScore(item: Receipt, listing: Listing): number {
 
 function receiptsFor(listing: Listing, field: string, seenQuotes: Set<string>): Receipt[] {
   const items: Receipt[] = [];
+  const fieldQuotes = new Set<string>();
   for (const item of listing.receipts) {
     if (item.field !== field || !item.quote.trim()) continue;
     const key = normalizeQuoteText(displayQuote(item.quote));
-    if (seenQuotes.has(key)) continue;
-    seenQuotes.add(key);
+    if (seenQuotes.has(key) || fieldQuotes.has(key)) continue;
+    fieldQuotes.add(key);
     items.push(item);
   }
-  return items.sort((a, b) => receiptScore(b, listing) - receiptScore(a, listing)).slice(0, 2);
+  const shown = items.sort((a, b) => receiptScore(b, listing) - receiptScore(a, listing)).slice(0, 2);
+  for (const item of shown) seenQuotes.add(normalizeQuoteText(displayQuote(item.quote)));
+  return shown;
 }
 
 export function ReceiptList({ listing, field }: { listing: Listing; field: string }) {
