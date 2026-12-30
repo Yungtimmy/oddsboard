@@ -1,0 +1,516 @@
+{
+ "hackathons": [
+  {
+   "Link": "https://luma.com/jdrcdows",
+   "Platform": "Other",
+   "Prize Pool": "$3,000+ (growing with sponsors): Grand $1,000, track winners $400 each, Best Break $400",
+   "Deadline (WAT)": "2027-01-17T12:00:00.000+01:00",
+   "Hackathon": "Frontier Security Hackathon 2027 (December Labs)"
+  },
+  {
+   "Link": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+   "Platform": "Other",
+   "Prize Pool": "$400,000 cash: 1st $250,000, 2nd $100,000, 3rd $50,000 (only 3 winners)",
+   "Deadline (WAT)": "2027-01-06T00:59:00.000+01:00",
+   "Hackathon": "Google Kaggle: Agent Harness on Physical-Engineering's Last Exam"
+  },
+  {
+   "Link": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+   "Platform": "Other",
+   "Prize Pool": "$10,000 cash: Grand $4,000, Runner-up $2,500, 3rd $1,500, Best use of shared memory $1,000, People's choice $1,000",
+   "Deadline (WAT)": "2027-01-17T17:30:00.000Z",
+   "Hackathon": "ContextCon: AI Agent Hackathon (Meko / YugabyteDB)"
+  },
+  {
+   "Link": "https://www.loops.house/moi-devx-hackathon",
+   "Platform": "Other",
+   "Prize Pool": "$1,000 prize pool",
+   "Deadline (WAT)": "2027-01-27",
+   "Hackathon": "MOI Devx Hackathon"
+  },
+  {
+   "Link": "https://coinstats.app/api/hackathon/",
+   "Platform": "Other",
+   "Prize Pool": "$2,000 cash; cash is $500 USDC per track winner (4 tracks). $50K advertised includes a 1 yr Business API plan",
+   "Deadline (WAT)": "2027-02-16T00:59:00.000+01:00",
+   "Hackathon": "CoinStats API Hackathon"
+  },
+  {
+   "Link": "https://dorahacks.io/hackathon/bytex-trading-engine/detail",
+   "Platform": "DoraHacks",
+   "Prize Pool": "1,500 USDT: run report $5 x 40, strategy $50 x 15, indicator $50 x 4, exchange sandbox $20 x 6, volume bonus $100/$60/$40/$15/$15",
+   "Deadline (WAT)": "2027-01-06T23:59:00.000Z",
+   "Hackathon": "Bytex Open-Source Trading Engine Hackathon",
+   "Eligibility": "Anyone with a GitHub account they actually use",
+   "Format": "remote",
+   "Requirements": "Join the Bytex Discord to receive any reward. One GitHub account per person. No KYC."
+  },
+  {
+   "Link": "https://machineage.devpost.com/",
+   "Platform": "Devpost",
+   "Prize Pool": "$10,000 cash ($5,000 / $3,000 / $2,000)",
+   "Deadline (WAT)": "2027-03-31",
+   "Hackathon": "MACHINE AGE: 90-Day Global AI Challenge",
+   "Eligibility": "Online",
+   "Format": "remote"
+  },
+  {
+   "Link": "https://hackathon.parano1d.org/",
+   "Platform": "Other",
+   "Prize Pool": "$100,000 in NOID (5 tracks x $13,000 / $5,000 / $2,000)",
+   "Deadline (WAT)": "2027-01-15T00:59:00.000+01:00",
+   "Hackathon": "Parano1d Global Hackathon (BEYONDQUANTUM)"
+  },
+  {
+   "Link": "https://minepi.com/pi-next/",
+   "Platform": "Other",
+   "Prize Pool": "200,000 USDT (50,000 Judges' Pick + 150,000 Community Engagement)",
+   "Deadline (WAT)": "2027-01-06T08:59:00.000+01:00",
+   "Hackathon": "Pi Next Hackathon"
+  },
+  {
+   "Link": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+   "Platform": "HackQuest",
+   "Prize Pool": "$65,000 (9 partner tracks)",
+   "Deadline (WAT)": "2027-01-16T00:59:00.000+01:00",
+   "Hackathon": "BNB Privacy Hackathon"
+  },
+  {
+   "Link": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+   "Platform": "HackQuest",
+   "Prize Pool": "100,000 USDG",
+   "Deadline (WAT)": "2027-03-01T03:59:00.000+01:00",
+   "Hackathon": "Arbitrum Open House São Paulo: Online Buildathon"
+  },
+  {
+   "Link": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/",
+   "Platform": "TAIKAI",
+   "Prize Pool": "$100,000+ (cash & KNTQ)",
+   "Deadline (WAT)": "2027-02-05T05:59:00.000+01:00",
+   "Hackathon": "Elysium Precompiles Hackathon"
+  },
+  {
+   "Link": "https://www.hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon",
+   "Platform": "HackQuest",
+   "Prize Pool": "$17,000 USDC",
+   "Deadline (WAT)": "2027-01-19T16:59:00.000+01:00",
+   "Hackathon": "2026 Bittensor Global Hackathon"
+  },
+  {
+   "Link": "https://www.colosseum.com/eternal",
+   "Platform": "Colosseum",
+   "Prize Pool": "$25,000 USDC",
+   "Deadline (WAT)": "2027-03-20",
+   "Hackathon": "Colosseum Eternal"
+  },
+  {
+   "Link": "https://dorahacks.io/hackathon/visionpsy/detail",
+   "Platform": "DoraHacks",
+   "Prize Pool": "2,750 USDT",
+   "Deadline (WAT)": "2027-01-17T17:00:00.000+01:00",
+   "Hackathon": "VisionPsy Hackathon: Build Agents That See"
+  },
+  {
+   "Link": "https://twilio.devpost.com/",
+   "Platform": "Devpost",
+   "Prize Pool": "$30,000 cash",
+   "Deadline (WAT)": "2027-01-26T02:00:00.000+01:00",
+   "Hackathon": "Twilio Voice AI Hackathon",
+   "Eligibility": "Online",
+   "Format": "remote"
+  },
+  {
+   "Link": "https://cognizant-agenticweb.devpost.com/",
+   "Platform": "Devpost",
+   "Prize Pool": "$10,000 cash + credits",
+   "Deadline (WAT)": "2027-01-11T17:00:00.000+01:00",
+   "Hackathon": "Open Agentic Web Challenge",
+   "Eligibility": "Online",
+   "Format": "remote"
+  },
+  {
+   "Link": "https://cloud9.devpost.com/",
+   "Platform": "Devpost",
+   "Prize Pool": "$25,000 cash + perks",
+   "Deadline (WAT)": "2027-01-12T20:00:00.000+01:00",
+   "Hackathon": "Cloud9 x JetBrains: Sky's The Limit",
+   "Eligibility": "Online",
+   "Format": "remote"
+  },
+  {
+   "Link": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+   "Platform": "Starfield Labs",
+   "Prize Pool": "PS5 Pro + GTA VI (no cash)",
+   "Deadline (WAT)": "2027-01-31T23:59:00.000+01:00",
+   "Hackathon": "Ultimate AI Game Hackathon"
+  }
+ ],
+ "bounties": [
+  {
+   "Deadline (WAT)": "2027-01-31T20:59:00.000+01:00",
+   "Type": "🎬 Video",
+   "Platform": "Other",
+   "Reward": "$200,000 prize fund; qualifying videos may share the pool, with virality as the core criterion",
+   "Link": "https://t.me/contest/464",
+   "Bounty": "Telegram Ambassador Contest"
+  },
+  {
+   "Deadline (WAT)": "2027-01-10T16:59:00.000+01:00",
+   "Type": "🤖 AI",
+   "Platform": "X",
+   "Reward": "$10,000 cash prize pool across Drama and Social Media tracks",
+   "Link": "https://x.com/Miora_Design/status/2133638357666156818",
+   "Bounty": "Cheer with Miora: Holiday AI Creator Contest"
+  },
+  {
+   "Deadline (WAT)": "2027-01-06T23:00:00.000+01:00",
+   "Type": "🤖 AI",
+   "Platform": "Other",
+   "Reward": "$50,000 cash Grand Prix; other places are Higgsfield credits",
+   "Link": "https://higgsfield.ai/contests/arena-zero",
+   "Bounty": "Arena Zero Contest (Higgsfield)"
+  },
+  {
+   "Deadline (WAT)": "2027-01-13T00:59:00.000+01:00",
+   "Type": "🤖 AI",
+   "Platform": "Other",
+   "Reward": "$20,000 Topview cash (grand $6,000); up to ~$200,000 including Alibaba Cloud prizes",
+   "Link": "https://www.topview.ai/activity/topview-happywan-challenge",
+   "Bounty": "Topview AI Action: Alibaba Cloud AI Film Awards"
+  },
+  {
+   "Deadline (WAT)": "2027-01-14T16:59:00.000+01:00",
+   "Type": "🤖 AI",
+   "Platform": "Other",
+   "Reward": "$2,250 cash + 190,000 Lumens ($1,500 grand prize)",
+   "Link": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+   "Bounty": "PicLumen x HappyWan AI Video Contest"
+  },
+  {
+   "Deadline (WAT)": "2027-01-19T20:59:00.000+01:00",
+   "Type": "🤖 AI",
+   "Platform": "Other",
+   "Reward": "$65,000 cash across four winners: 1st $30,000, 2nd $20,000, 3rd $10,000, Fan Favourite $5,000, plus Cascade credits",
+   "Link": "https://cascadestudio.ai/competition",
+   "Bounty": "Cascade Greenlight Competition"
+  },
+  {
+   "Deadline (WAT)": "2027-04-05T17:00:00.000+01:00",
+   "Type": "🤖 AI",
+   "Platform": "Other",
+   "Reward": "Grand Prix $50,000, Gold $25,000, Silver $10,000, Honoree ×2 $5,000, Merit ×5 $1,000, plus Runway credits",
+   "Link": "https://aif.runwayml.com/",
+   "Bounty": "Runway AI Festival 2027 (Film)"
+  },
+  {
+   "Deadline (WAT)": "2027-01-08T08:45:00.000+01:00",
+   "Type": "🤖 AI",
+   "Platform": "Other",
+   "Reward": "Season 2 community awards $25,750. All-season historical totals and last-season submission counts are not used.",
+   "Link": "https://www.chromaawards.com/",
+   "Bounty": "Chroma Awards Season 2"
+  },
+  {
+   "Deadline (WAT)": "2027-01-16T08:59:00.000+01:00",
+   "Type": "🤖 AI",
+   "Platform": "Other",
+   "Reward": "$27,500 cash: Best Film $10,000, Best Animation $5,000, Best Direction $2,500, five more awards $2,000 each",
+   "Link": "https://flick.art/festival/rules",
+   "Bounty": "Flick AI Film Festival 2027"
+  },
+  {
+   "Deadline (WAT)": "2027-01-05T23:59:00.000+01:00",
+   "Type": "🎬 Video",
+   "Platform": "Other",
+   "Reward": "₦30M season pool (₦25M main: 1st ₦2M; 60 finalists ₦250K each) + ₦5M side quests",
+   "Link": "https://monica.cash/creator-challenge/seasons/money-in-motion",
+   "Bounty": "Monica Creator Challenge S2: Money in Motion"
+  },
+  {
+   "Deadline (WAT)": "2027-01-15T23:59:00.000+01:00",
+   "Type": "🎬 Video",
+   "Platform": "Other",
+   "Reward": "$10,000 total across 25 winners (paid as naira value into a Pandar wallet)",
+   "Link": "https://creators.pandar.ng/",
+   "Bounty": "Pandar #FlipTheStory Video Bounty"
+  },
+  {
+   "Deadline (WAT)": "2027-01-04T16:59:00.000+01:00",
+   "Type": "🧵 Thread",
+   "Platform": "Superteam Earn",
+   "Reward": "1,000 USDC across 30 winners (1st 150, 2nd 100, 3rd 70, 4th–10th 40, 20 bonus × 20)",
+   "Link": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+   "Bounty": "TokenPocket Holiday Creator Challenge",
+   "Eligibility": "Global",
+   "Format": "remote"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Type": "🎬 Video",
+   "Platform": "X",
+   "Reward": "$5,000 campaign: top 3 videos share $1,500 + daily rewards up to $100",
+   "Link": "https://x.com/pviumapp/status/2129818242671661272",
+   "Bounty": "Pvium P2ID Video Campaign"
+  },
+  {
+   "Deadline (WAT)": "2027-01-08",
+   "Type": "🤖 AI",
+   "Platform": "Other",
+   "Reward": "$500 USDC across 9 creators (1st–2nd $75, 3rd–9th $50)",
+   "Link": "https://scribble.network/bounties/moi-tech",
+   "Bounty": "MOI x Scribble: Mandate Agent Permissions Bounty"
+  },
+  {
+   "Deadline (WAT)": "2027-01-19T17:59:59.000+01:00",
+   "Type": "🎬 Video",
+   "Platform": "Superteam Earn",
+   "Reward": "1,000 USDC across 15 winners (5 standout × 100, 10 highlights × 50)",
+   "Link": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
+   "Bounty": "Build Station: Winter Challenge | Race Updates (Superteam Vietnam)",
+   "Eligibility": "Global",
+   "Format": "remote",
+   "Requirements": "Join at least one Winter Challenge workshop, live build, or mentoring session, or register a product and build with Superteam Vietnam support."
+  },
+  {
+   "Deadline (WAT)": "2027-01-25T18:29:00.000Z",
+   "Type": "💻 Dev",
+   "Platform": "DoraHacks",
+   "Reward": "300 USDC: 1st $125, 2nd $75, 3rd $50, and 2 × $25 for friction or bug reports",
+   "Link": "https://dorahacks.io/hackathon/solieum-testnet-bounty/detail",
+   "Bounty": "Solieum Testnet Builder Bounty",
+   "Eligibility": "Virtual",
+   "Format": "remote",
+   "Requirements": "Public repo and demo video. Original work only. People in OFAC-sanctioned countries or regions cannot receive prizes. Testnet coins only."
+  }
+ ],
+ "ambassadors": [
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Token rewards / redeemable points post-TGE (site); free AI API credits (starter pack) and revenue share on credit referrals (form); swag, OG NFTs, event access, speaker slots. Not a fixed salary.",
+   "Category": "⛓️ L1 / L2",
+   "Application": "https://ambassador.helalabs.com",
+   "Program": "HeLa Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Backed by a $1M Creator Fund: referral commissions and milestone incentives tailored per partnership; trading fee perks, selected airdrops/Earn access, early product access, swag, events. Amounts not fixed.",
+   "Category": "📱 Consumer / Exchange",
+   "Application": "https://forms.gle/HmgDKbcRTexjmbVaA",
+   "Program": "LBank Mutuals Creator & Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Complimentary HeyGen generative credits; grants to sponsor AI video workshops/events; official ambassador badge; private ambassador community; featuring opportunities.",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://form.typeform.com/to/jewlqU53",
+   "Program": "HeyGen Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "25% of what referred customers pay Boat for 12 months (paid monthly via Dub) + $100/month in Boat compute credits + 40 free credits per referred signup.",
+   "Category": "🛠️ DevTools / Infra",
+   "Application": "https://partners.dub.co/boat/apply",
+   "Program": "Boat Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Droid credits: full Max plan as Apprentice, Ultra as Craftsman, unlimited as Artisan; mentorship, swag kits, early access, Guild Slack; Artisan adds conference travel stipend and hiring fast-track.",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://factory.com/ambassador",
+   "Program": "Factory Guild (Factory Ambassadors)"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Event budget support up to $5,000 (tailored to city and scale); complimentary Tripo credits for attendees; merch, prizes and awards; official channel exposure. Individual ambassador pay not stated.",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://studio.tripo3d.ai/sitehost-pages/ambassador-program/apply.html",
+   "Program": "Tripo Ambassador Program (incl. Onstage events)"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Monthly USDC rewards (base amount not published) + $20 for every real liquidity provider you bring in; private circle of Solana LPs and creators.",
+   "Category": "💱 DeFi / Perps",
+   "Application": "https://apply.coffer.so/ambassadors",
+   "Program": "Coffer Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Kimi API credits, ambassador resources and community support; early access to new models/features; co-creation sessions with the Kimi team; official-channel recognition. Credit amount not stated.",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://www.kimi.ai/activities/surveys/ambassador",
+   "Program": "Kimi Ambassador Program (Moonshot AI)"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "100,000 promotional API credits every 30 days while active (up to 3 allocations in a 90-day pilot); private Discord, technical feedback, early access where available.",
+   "Category": "🛠️ DevTools / Infra",
+   "Application": "https://www.context.dev/ambassadors",
+   "Program": "Context.dev Ambassadors"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Monthly Command Code credits; event costs covered for meetups/workshops/hackathons; early access to features/models; ambassador merch; private Discord with the team. Free to join, unpaid role.",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://docs.google.com/forms/d/e/1FAIpQLScWWbdz1exTmOb7o62r884k7GK_ckVOX4-GRlDSQh-rr5LZdQ/viewform",
+   "Program": "Command Code Ambassadors"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "$100 sandbox credits to start (any of 35+ providers via the router); monthly top-ups by posts/views: $250/month as Builder, $500/month + co-marketing as Lead. Unpaid (credits only).",
+   "Category": "🛠️ DevTools / Infra",
+   "Application": "https://www.computesdk.com/ambassadors",
+   "Program": "ComputeSDK Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Up to $200 per eligible content piece (max 4/month) + up to $600/month Growth Performance Reward (tied to new/active traders and volume)",
+   "Category": "📱 Consumer / Exchange",
+   "Application": "https://okx-events.typeform.com/to/QYbKuc2Q",
+   "Program": "OKX Emerging Creator Hub"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Free Akash Console credits to deploy apps/APIs/AI models; eligibility for bounties ($$) for high-impact contributions; swag, mentorship, event support, recognition (form describes it as a volunteer program)",
+   "Category": "🛠️ DevTools / Infra",
+   "Application": "https://docs.google.com/forms/d/e/1FAIpQLSd5u5dzFwWewcJ1h7fU206nRVFrO5MnUh4WYBlEdJJgvlj2ow/viewform",
+   "Program": "Akash Student Ambassador Program (Spring '27)"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Monthly stipend (amount not published) + performance-based bonuses; leadership/professional development",
+   "Category": "🌍 Africa / Regional",
+   "Application": "https://forms.gle/21pJ2SuK69tw81L27",
+   "Program": "LearnWay Ambassador Program (Nigeria & Ghana, Cohort 1)"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Task points redeemable in ETC (1 point = 1 ETC, subject to quarterly review) after a one-month probation; quarterly sprint bonuses; quarterly Top Ambassador gets conference ticket or gift box; student Top Ambassadors get an EGD recommendation letter",
+   "Category": "⛓️ L1 / L2",
+   "Application": "https://docs.google.com/forms/d/e/1FAIpQLSdKV_L1Xk6tEEsuVBqhsTntYTi5zGctz6wvEZK6LOfrj_Hvkw/viewform",
+   "Program": "ETC Ambassador Program (ETC Grants DAO)"
+  },
+  {
+   "Deadline (WAT)": "2027-01-06T09:00:00.000+01:00",
+   "Perks / Pay": "All-expenses-paid SF kick-off trip (Jan 29–31, 2027); campus event funding, supplies & swag; reimbursed travel to one verified hackathon; 1 year X Ultra; early feature access; private Slack + monthly AMAs with SpaceXSI",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://anysphere.typeform.com/campus-spring27",
+   "Program": "Grok Campus Lead (Spring 2027)"
+  },
+  {
+   "Deadline (WAT)": "2027-01-20",
+   "Perks / Pay": "Cash prizes, merch, certificate, possible paid internships/scholarships, mentorship, event invites (no fixed stipend found)",
+   "Category": "🌍 Africa / Regional",
+   "Application": "https://calen.finance/ambassadors/apply",
+   "Program": "Calen Campus Ambassador Programme"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "500K–1M credits/year, monthly prizes in cash, gear or bonus credits, and funded events.",
+   "Category": "🛠️ DevTools / Infra",
+   "Application": "https://www.firecrawl.dev/ambassadors",
+   "Program": "Firecrawl Ambassadors (Founding 100)"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Chapter support + Instawards (small builder grants via local chapters) and a path to Stellar Community Fund; no fixed stipend published",
+   "Category": "⛓️ L1 / L2",
+   "Application": "https://stellar.gitbook.io/ambassador-program/get-involved/become-an-ambassador",
+   "Program": "Stellar Ambassador Program (Nigeria Chapter)"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Monthly base reward (amount not publicly disclosed); early product briefs; exclusive merch; learning resources",
+   "Category": "📱 Consumer / Exchange",
+   "Application": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+   "Program": "Bybit Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Monthly stipend up to ₦250,000 + performance cash bonuses, Vent merch, possible internship",
+   "Category": "🌍 Africa / Regional",
+   "Application": "https://forms.gle/5CoeJu2wBhqMmnwm6",
+   "Program": "Vent Campus Ambassador Program (Cohort 3, Nigeria)"
+  },
+  {
+   "Deadline (WAT)": "2027-01-08",
+   "Perks / Pay": "Recognition, private ambassador Discord, briefings with leadership, swag, VIP event access; no cash stipend published",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://forms.gle/UPjnopVhACiTa8my7",
+   "Program": "AAIF Ambassador Program 2027 (Agentic AI Foundation)"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Official recognition, meetup/workshop backing, direct feedback loop with Circle; pay not publicly disclosed",
+   "Category": "🛠️ DevTools / Infra",
+   "Application": "https://www.circle.com/developer-ambassador-application",
+   "Program": "Circle Developer Ambassador"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "$20–$500/mo compute credits (apply form says at least $100/mo, up to $1,000 on request); 15–25% referral revenue share for 12 months",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://partners.dub.co/instabox/apply",
+   "Program": "InstaBox Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": "2027-01-14",
+   "Perks / Pay": "Rewards and payouts scaled by contribution (amount not disclosed); private ambassador channel; early feature access",
+   "Category": "💱 DeFi / Perps",
+   "Application": "https://forms.gle/xA892m93c3AFmCr16",
+   "Program": "QuantArc Ambassador Program (Cohort 2)"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Free Capy Max plan ($200 value at Ambassador level; $500 at Lead), early access, event swag/budget",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://capy.ai/ambassadors",
+   "Program": "Capy Ambassadors"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Not publicly disclosed (third-party posts mention future rewards)",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://docs.google.com/forms/d/e/1FAIpQLScM_PLZ9A6FglzHTHIST7-Q27Iifze5ynOxeVOv-Yil8hBexA/viewform",
+   "Program": "ALPHEA Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Education resources, early course access, ambassador badge, network; pay not publicly disclosed",
+   "Category": "🛠️ DevTools / Infra",
+   "Application": "https://cyfrin.typeform.com/ambassadors",
+   "Program": "Cyfrin / Updraft Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Future rewards subject to eligibility and program terms; amount not disclosed",
+   "Category": "💱 DeFi / Perps",
+   "Application": "https://forms.gle/64hymQaaSAKLpipT8",
+   "Program": "De¹ Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "Task-based incentives (discretionary), possible conference tickets, event support, merch",
+   "Category": "⛓️ L1 / L2",
+   "Application": "https://vara.network/ambassadors/apply",
+   "Program": "Vara Network Ambassador Program"
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "50,000 API credits every 30 days while active, up to 150,000 over a 90-day pilot; early access; team feedback. Credits, not cash.",
+   "Category": "🛠️ DevTools / Infra",
+   "Application": "https://geekflare.com/ambassadors/",
+   "Program": "Geekflare Ambassador Program",
+   "Eligibility": "Developers, technical writers, creators and community organisers anywhere. No minimum follower count.",
+   "Requirements": "Apply with a free Geekflare account. One Geekflare contribution every 30 days."
+  },
+  {
+   "Deadline (WAT)": null,
+   "Perks / Pay": "No direct payment. Monthly API credits, event funding, pre-release access, swag, and recognition.",
+   "Category": "🤖 AI / Agents",
+   "Application": "https://claude.com/community/ambassadors",
+   "Program": "Claude Community Ambassadors",
+   "Eligibility": "Ambassadors come from anywhere in the world. The program is global.",
+   "Requirements": "No cost to join. Lead a community and have hands-on building experience with Claude."
+  }
+ ]
+}

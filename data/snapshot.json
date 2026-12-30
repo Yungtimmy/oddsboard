@@ -1,0 +1,5314 @@
+{
+  "version": 1,
+  "kind": "firecrawl",
+  "generatedAt": "2026-12-30T08:00:00.000Z",
+  "lastCheckedAt": "2026-12-29T22:37:50.345Z",
+  "countsObservedAt": "2026-12-29T22:37:50.345Z",
+  "notice": "Eligibility, cash, catches and receipts were rebuilt from saved Firecrawl pages, then corrected where the page text supported a fact the extractor missed.",
+  "listings": [
+    {
+      "id": "hackathon:https://luma.com/jdrcdows",
+      "category": "hackathon",
+      "name": "Frontier Security Hackathon 2027",
+      "organizer": "December Labs",
+      "host": "luma.com",
+      "url": "https://luma.com/jdrcdows",
+      "applyUrl": null,
+      "rewardText": "$3,000+ (growing with sponsors): Grand $1,000, track winners $400 each, Best Break $400",
+      "rewardNote": null,
+      "rewardUsd": 3000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-17T11:00:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "Open worldwide, except countries where prizes can't legally be paid out.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Prizes: $3,000+ (growing with sponsors)",
+          "sourceUrl": "https://luma.com/jdrcdows",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Open worldwide, except countries where prizes can't legally be paid out.",
+          "sourceUrl": "https://luma.com/jdrcdows",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Teams of 1–4. 18+.",
+          "sourceUrl": "https://luma.com/jdrcdows",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Sun 17 Jan, 12:00: submissions close",
+          "sourceUrl": "https://luma.com/jdrcdows",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": [
+        "Sun 17 Jan, 12:00:** submissions close"
+      ]
+    },
+    {
+      "id": "hackathon:https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+      "category": "hackathon",
+      "name": "Google Kaggle: Agent Harness on Physical-Engineering's Last Exam",
+      "organizer": null,
+      "host": "kaggle.com",
+      "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+      "applyUrl": null,
+      "rewardText": "$400,000 cash: 1st $250,000, 2nd $100,000, 3rd $50,000 (only 3 winners)",
+      "rewardNote": null,
+      "rewardUsd": 400000,
+      "sharedPool": false,
+      "count": 12718,
+      "countLabel": "entrants",
+      "countSource": "public-page",
+      "countObservedAt": "2026-12-29T22:40:00.000Z",
+      "deadline": "2027-01-05T23:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": "Open except residents of Crimea, the Donetsk and Luhansk regions, Cuba, Iran, North Korea, and sanctioned persons.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "exclude",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [
+        "CU",
+        "IR",
+        "KP"
+      ],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "$400,000",
+          "sourceUrl": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "(iii) not a resident of Crimea, so-called Donetsk People's Republic (DNR) or Luhansk People's Republic (LNR), Cuba, Iran, or North Korea",
+          "sourceUrl": "https://www.kaggle.com/competitions/physical-engineerings-last-exam/rules",
+          "source": "public-page",
+          "sourceName": null
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "rewardUsd",
+        "rewardKinds",
+        "eligibilityScope",
+        "includeCountries",
+        "includeRegions",
+        "excludeCountries",
+        "eligibility",
+        "rewardText"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+      "category": "hackathon",
+      "name": "ContextCon: AI Agent Hackathon",
+      "organizer": "Meko / YugabyteDB",
+      "host": "hackerearth.com",
+      "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+      "applyUrl": null,
+      "rewardText": "$10,000 cash: Grand $4,000, Runner-up $2,500, 3rd $1,500, Best use of shared memory $1,000, People's choice $1,000",
+      "rewardNote": "$10,000 cash: Grand $4,000, Runner-up $2,500, 3rd $1,500, Best use of shared memory $1,000, People's choice $1,000",
+      "rewardUsd": 10000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-17T17:30:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "Developers from anywhere in the world, aged 18 or older.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Submissions due\nPlease note that the hackathon submission deadline is January 17, 2027, at 9:30 AM Pacific Time (GMT-8).",
+          "sourceUrl": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "no_cost",
+          "quote": "Does it cost anything?\nNo. The hackathon is free to enter, and you can start on Meko for free.",
+          "sourceUrl": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Grand prize **$4,000**",
+          "sourceUrl": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Developers from anywhere in the world, aged 18 or older.",
+          "sourceUrl": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Developers from anywhere in the world, aged 18 or older.",
+          "sourceUrl": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "rewardText",
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://www.loops.house/moi-devx-hackathon",
+      "category": "hackathon",
+      "name": "MOI Devx Hackathon",
+      "organizer": null,
+      "host": "loops.house",
+      "url": "https://www.loops.house/moi-devx-hackathon",
+      "applyUrl": null,
+      "rewardText": "$1,000 prize pool",
+      "rewardNote": "The $1,000 figure may be paid partly or wholly as inference credits.",
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-27T23:59:00.000+01:00",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Submission ends Jan 27",
+          "sourceUrl": "https://www.loops.house/moi-devx-hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "How the distribution of prizes will be done depends on quality of projects. Could be mix to full in inference for builder the project further.",
+          "sourceUrl": "https://www.loops.house/moi-devx-hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://coinstats.app/api/hackathon/",
+      "category": "hackathon",
+      "name": "CoinStats API Hackathon",
+      "organizer": null,
+      "host": "coinstats.app",
+      "url": "https://coinstats.app/api/hackathon/",
+      "applyUrl": null,
+      "rewardText": "$2,000 cash; cash is $500 USDC per track winner (4 tracks).",
+      "rewardNote": "$2,000 cash; cash is $500 USDC per track winner (4 tracks). $50K advertised includes a 1 yr Business API plan",
+      "rewardUsd": 2000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-02-15T23:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "Anyone 18 or older, anywhere the hackathon is legally allowed.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": 50000,
+      "rewardKinds": [
+        "cash",
+        "credits"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Every track winner: $500 in USDC + 1 year of the CoinStats API Business plan",
+          "sourceUrl": "https://coinstats.app/api/hackathon/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "advertised",
+          "quote": "The total prize pool is $50K.",
+          "sourceUrl": "https://coinstats.app/api/hackathon/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "eligibility",
+          "quote": "Anyone 18 or older, anywhere the hackathon is legally allowed.",
+          "sourceUrl": "https://coinstats.app/api/hackathon/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Anyone 18 or older, anywhere the hackathon is legally allowed.",
+          "sourceUrl": "https://coinstats.app/api/hackathon/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "no_cost",
+          "quote": "No. Registration is free, and the first 500 builders to activate get the Standard API plan free until March 1, 2027.",
+          "sourceUrl": "https://coinstats.app/api/hackathon/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "prize",
+          "quote": "What can I win? Each of the 4 tracks has one winner, who gets $500 in USDC plus 1 year of the CoinStats API Business plan (80M credits a month, worth $11,988). The total prize pool is $50K.",
+          "sourceUrl": "https://coinstats.app/api/hackathon/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Feb 15 Submissions close",
+          "sourceUrl": "https://coinstats.app/api/hackathon/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "registration",
+          "quote": "Registration opens December 14 and closes January 19.",
+          "sourceUrl": "https://coinstats.app/api/hackathon/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": "2027-01-19T23:59:00.000Z",
+      "entryCloseLabel": "Registration closes",
+      "curatedLocks": [
+        "entryCloseAt",
+        "entryCloseLabel"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://machineage.devpost.com/",
+      "category": "hackathon",
+      "name": "MACHINE AGE: 90-Day Global AI Challenge",
+      "organizer": "Paramam",
+      "host": "Devpost",
+      "url": "https://machineage.devpost.com/",
+      "applyUrl": null,
+      "rewardText": "$10,000 cash ($5,000 / $3,000 / $2,000)",
+      "rewardNote": null,
+      "rewardUsd": 10000,
+      "sharedPool": false,
+      "count": 523,
+      "countLabel": "registrations",
+      "countSource": "public-api",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-03-31T23:59:00.000+01:00",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": "worldwide",
+      "eligibility": "MACHINE AGE is open to participants worldwide. The Devpost sidebar also says students only, so that restriction is not applied.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit"
+        },
+        {
+          "kind": "kyc",
+          "label": "Winners may need to provide identity, payment and tax information"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "MACHINE AGE is open to participants worldwide.",
+          "sourceUrl": "https://machineage.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Participants must be at least 18 years old, or have parental or legal guardian consent where legally permitted.",
+          "sourceUrl": "https://machineage.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:kyc",
+          "quote": "Winners may be required to provide identity, payment and tax information before receiving prizes.",
+          "sourceUrl": "https://machineage.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "prize",
+          "quote": "$ 10,000 in cash",
+          "sourceUrl": "https://machineage.devpost.com/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "prize",
+          "quote": "$10,000 in cash",
+          "sourceUrl": "https://machineage.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Jan 1 – Mar 31, 2027",
+          "sourceUrl": "https://machineage.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "MACHINE AGE is open to participants worldwide, regardless of educational background, professional experience or geographical location.",
+          "sourceUrl": "https://machineage.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://hackathon.parano1d.org/",
+      "category": "hackathon",
+      "name": "Parano1d Global Hackathon",
+      "organizer": "BEYONDQUANTUM",
+      "host": "hackathon.parano1d.org",
+      "url": "https://hackathon.parano1d.org/",
+      "applyUrl": null,
+      "rewardText": "$100,000 in NOID (5 tracks x $13,000 / $5,000 / $2,000)",
+      "rewardNote": "Registration closes 31 December 2026 at 23:59 UTC. Final submission stays 14 January 2027.",
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-14T23:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "The competition is online and open to builders worldwide.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "tokens"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "The competition is online and open to builders worldwide.",
+          "sourceUrl": "https://hackathon.parano1d.org/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "$13,000 for first place, $5,000 for second place and $2,000 for third place, paid in NOID.",
+          "sourceUrl": "https://hackathon.parano1d.org/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "registration",
+          "quote": "Register by December 31, 2026 at 23:59 UTC.",
+          "sourceUrl": "https://hackathon.parano1d.org/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Submit project by January 14.",
+          "sourceUrl": "https://hackathon.parano1d.org/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": "2026-12-31T23:59:00.000Z",
+      "entryCloseLabel": "Registration closes",
+      "curatedLocks": [
+        "entryCloseAt",
+        "entryCloseLabel"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://minepi.com/pi-next/",
+      "category": "hackathon",
+      "name": "Pi Next Hackathon",
+      "organizer": null,
+      "host": "minepi.com",
+      "url": "https://minepi.com/pi-next/",
+      "applyUrl": null,
+      "rewardText": "200,000 USDT (50,000 Judges' Pick + 150,000 Community Engagement)",
+      "rewardNote": null,
+      "rewardUsd": 200000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-06T07:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "Developers, startups, and innovators worldwide are invited to join",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Tuesday, January 5, 2027 11:59 PM PST (Wednesday, January 6, 2027 07:59 AM UTC)",
+          "sourceUrl": "https://minepi.com/pi-next/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Developers, startups, and innovators worldwide are invited to join Pi Next: Pi Network’s all-new hackathon.",
+          "sourceUrl": "https://minepi.com/pi-next/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "200,000 USDT Total Prize Pool",
+          "sourceUrl": "https://minepi.com/pi-next/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+      "category": "hackathon",
+      "name": "BNB Privacy Hackathon",
+      "organizer": "BNB Chain",
+      "host": "HackQuest",
+      "url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+      "applyUrl": null,
+      "rewardText": "$65,000 (9 partner tracks)",
+      "rewardNote": "The $65,000 headline includes a Zama track paid in cUSDT. Separate AWS credits are not counted as cash.",
+      "rewardUsd": 65000,
+      "sharedPool": false,
+      "count": 1292,
+      "countLabel": "Participants",
+      "countSource": "firecrawl",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-01-15T23:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Registration Dec 15,2026 07:00 - Jan 15,2027 18:59",
+          "sourceUrl": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "65,000 USD",
+          "sourceUrl": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "10,000 cUSDT across up to five winners.",
+          "sourceUrl": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+      "category": "hackathon",
+      "name": "Arbitrum Open House São Paulo: Online Buildathon",
+      "organizer": "Arbitrum Foundation",
+      "host": "HackQuest",
+      "url": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+      "applyUrl": null,
+      "rewardText": "70,000 USDG in prizes, plus up to 30,000 USDG in milestone grants",
+      "rewardNote": "Prizes are 55,000 USDG overall plus 15,000 USDG for promising products. Grants are separate and not guaranteed. All prizes are subject to development-tied milestones.",
+      "rewardUsd": 70000,
+      "sharedPool": false,
+      "count": 474,
+      "countLabel": "Participants",
+      "countSource": "firecrawl",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-03-01T02:59:00.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": "worldwide",
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "funding"
+      ],
+      "catches": [
+        {
+          "kind": "milestones",
+          "label": "Prizes depend on development milestones"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Submission Feb 7,2027 22:01 - Feb 28,2027 21:59",
+          "sourceUrl": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Overall Prize55,000 USDG",
+          "sourceUrl": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Up to $30k USDG in milestone-based grants for selected projects",
+          "sourceUrl": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "All prizes are subject to development-tied milestones.",
+          "sourceUrl": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:milestones",
+          "quote": "All prizes are subject to development-tied milestones.",
+          "sourceUrl": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/",
+      "category": "hackathon",
+      "name": "Elysium Precompiles Hackathon",
+      "organizer": "Kinetiq",
+      "host": "TAIKAI",
+      "url": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/",
+      "applyUrl": null,
+      "rewardText": "Over $100,000 in prizes",
+      "rewardNote": "The page also mentions over $500,000 in builder incentives. That figure is not an advertised prize total.",
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": 652,
+      "countLabel": "Participants",
+      "countSource": "firecrawl",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-02-05T04:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "tokens"
+      ],
+      "catches": [
+        {
+          "kind": "kyc",
+          "label": "KYC"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Tap into **over $500,000 in builder incentives** during the hackathon and compete for a share of **over $100,000 in prizes** to fuel your next app on Elysium.",
+          "sourceUrl": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "**4 February, 11:59 p.m.** — Submissions close for the main track and all sponsor bounties.",
+          "sourceUrl": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "no_cost",
+          "quote": "Participation in this Challenge is free",
+          "sourceUrl": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:kyc",
+          "quote": "Main-track winners must complete identity verification (KYC) to receive their cash payout.",
+          "sourceUrl": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://www.hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon",
+      "category": "hackathon",
+      "name": "2026 Bittensor Global Hackathon",
+      "organizer": "Federation",
+      "host": "HackQuest",
+      "url": "https://www.hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon",
+      "applyUrl": null,
+      "rewardText": "$17,000 USDC",
+      "rewardNote": null,
+      "rewardUsd": 17000,
+      "sharedPool": false,
+      "count": 939,
+      "countLabel": "Participants",
+      "countSource": "firecrawl",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-01-19T15:59:00.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": "worldwide",
+      "eligibility": "Open worldwide to builders aged 18+, subject to local laws and sanctions. Organizers, judges, and host staff are not eligible for prizes.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "kyc",
+          "label": "KYC"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Build innovative subnets, developer infrastructure, and real-world decentralized AI applications across 3 tracks to compete for a **$17,000** total prize pool!",
+          "sourceUrl": "https://www.hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Eligibility: Open worldwide to builders aged 18+, subject to local laws and sanctions. Organizers, judges, and host staff are not eligible for prizes.",
+          "sourceUrl": "https://www.hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:kyc",
+          "quote": "subject to standard KYC/sanctions verification",
+          "sourceUrl": "https://www.hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://www.colosseum.com/eternal",
+      "category": "hackathon",
+      "name": "Colosseum Eternal",
+      "organizer": null,
+      "host": "Colosseum",
+      "url": "https://www.colosseum.com/eternal",
+      "applyUrl": null,
+      "rewardText": "$25,000 USDC",
+      "rewardNote": "The saved page says start a sprint by Sun, Mar 21, 2027. Winners may also be considered for $250,000 in pre-seed funding. That amount is not an advertised prize total.",
+      "rewardUsd": 25000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-03-20T23:59:00.000+01:00",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": "All crypto developers and startup founders are welcome to participate when Eternal is open.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "funding"
+      ],
+      "catches": [
+        {
+          "kind": "no_vc",
+          "label": "No venture funding raised for the submitted startup"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "a $25,000 non-dilutive prize granted to the most innovative submission in each semi-annual round.",
+          "sourceUrl": "https://www.colosseum.com/eternal",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "prize",
+          "quote": "considered for $250,000 in pre-seed funding",
+          "sourceUrl": "https://www.colosseum.com/eternal",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "eligibility",
+          "quote": "All crypto developers and startup founders are welcome to participate when Eternal is open.",
+          "sourceUrl": "https://www.colosseum.com/eternal",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Start your sprint by Sun, Mar 21, 2027.",
+          "sourceUrl": "https://www.colosseum.com/eternal",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:no_vc",
+          "quote": "To be eligible for the Award, however, the team cannot have raised venture capital for the startup submitted to Eternal.",
+          "sourceUrl": "https://www.colosseum.com/eternal",
+          "source": "public-page",
+          "sourceName": null
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://dorahacks.io/hackathon/visionpsy/detail",
+      "category": "hackathon",
+      "name": "VisionPsy Hackathon: Build Agents That See",
+      "organizer": null,
+      "host": "DoraHacks",
+      "url": "https://dorahacks.io/hackathon/visionpsy/detail",
+      "applyUrl": null,
+      "rewardText": "2,750 USDT",
+      "rewardNote": null,
+      "rewardUsd": 2750,
+      "sharedPool": false,
+      "count": 539,
+      "countLabel": "hackers",
+      "countSource": "firecrawl",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-01-17T16:00:00.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "2,750 USDT in builder prizes.",
+          "sourceUrl": "https://dorahacks.io/hackathon/visionpsy/detail",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "**17 January · 16:00 UTC** · Registration and submissions close.",
+          "sourceUrl": "https://dorahacks.io/hackathon/visionpsy/detail",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://twilio.devpost.com/",
+      "category": "hackathon",
+      "name": "Twilio Voice AI Hackathon",
+      "organizer": "Twilio",
+      "host": "Devpost",
+      "url": "https://twilio.devpost.com/",
+      "applyUrl": null,
+      "rewardText": "$30,000 cash",
+      "rewardNote": null,
+      "rewardUsd": 30000,
+      "sharedPool": false,
+      "count": 9578,
+      "countLabel": "registrations",
+      "countSource": "public-api",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-01-26T01:00:00.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": "worldwide",
+      "eligibility": "Open worldwide except listed excluded countries, including Brazil, Russia, Cuba, Iran and North Korea.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "exclude",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [
+        "BR",
+        "RU",
+        "CU",
+        "IR",
+        "KP"
+      ],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "Individuals who are residents of, or Organizations domiciled in, a country, state, province or territory where the laws of the United States or local law prohibits participating or receiving a prize in the Hackathon (including, but not limited to, Brazil, province of Quebec, Russia, Crimea, Cuba, Iran, and North Korea and any other country which is comprehensively sanctioned by the U.S. Treasury’s Office of Foreign Assets Control)",
+          "sourceUrl": "https://twilio.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "no_cost",
+          "quote": "NO PURCHASE OR PAYMENT NECESSARY TO ENTER OR WIN.",
+          "sourceUrl": "https://twilio.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Individuals who are at least the age of majority where they reside as of the time of entry",
+          "sourceUrl": "https://twilio.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Registration Period and Submission Period: December 1, 2026 (9:00 am Pacific Time) – January 25, 2027 (5:00 pm Pacific Time)",
+          "sourceUrl": "https://twilio.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline: Jan 25, 2027 @ 8:00pm EST",
+          "sourceUrl": "https://twilio.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "$30,000 in cash",
+          "sourceUrl": "https://twilio.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://cognizant-agenticweb.devpost.com/",
+      "category": "hackathon",
+      "name": "Open Agentic Web Challenge",
+      "organizer": "Cognizant",
+      "host": "Devpost",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "applyUrl": null,
+      "rewardText": "$10,000 cash + credits",
+      "rewardNote": null,
+      "rewardUsd": 10000,
+      "sharedPool": false,
+      "count": 10639,
+      "countLabel": "registrations",
+      "countSource": "public-api",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-01-11T16:00:00.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": "worldwide",
+      "eligibility": "Open worldwide except listed excluded countries, including Brazil, Russia, Cuba, Iran and North Korea.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "exclude",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [
+        "BR",
+        "RU",
+        "CU",
+        "IR",
+        "KP"
+      ],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "Individuals who are residents of, or Organizations domiciled in, a country, state, province or territory where the laws of the United States or local law prohibits participating or receiving a prize in the Hackathon (including, but not limited to, Brazil, Quebec, Russia, Crimea, Cuba, Iran, and North Korea and any other country which is comprehensively sanctioned by the U.S. Treasury’s Office of Foreign Assets Control)",
+          "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Individuals who are at least the age of majority where they reside as of the time of entry",
+          "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Submission Period: Wednesday, November 11, 2026 (8:00 pm Pacific Time) – Monday, January 11, 2027 (8:00 am Pacific Time)",
+          "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline: Jan 11, 2027 @ 11:00am EST",
+          "sourceUrl": "https://cognizant-agenticweb.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Who can participate - Above legal age of majority in country of residence - All countries/territories, excluding standard exceptions",
+          "sourceUrl": "https://cognizant-agenticweb.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "**$10,000** in cash",
+          "sourceUrl": "https://cognizant-agenticweb.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "no_cost",
+          "quote": "NO PURCHASE OR PAYMENT NECESSARY TO ENTER OR WIN.",
+          "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://cloud9.devpost.com/",
+      "category": "hackathon",
+      "name": "Cloud9 x JetBrains: Sky's The Limit",
+      "organizer": "Cloud9",
+      "host": "Devpost",
+      "url": "https://cloud9.devpost.com/",
+      "applyUrl": null,
+      "rewardText": "$25,000 cash + perks",
+      "rewardNote": null,
+      "rewardUsd": 25000,
+      "sharedPool": false,
+      "count": 6986,
+      "countLabel": "registrations",
+      "countSource": "public-api",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-01-12T19:00:00.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": "worldwide",
+      "eligibility": "Open worldwide except listed excluded countries, including Brazil, Russia, Cuba, Iran and North Korea.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "exclude",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [
+        "BR",
+        "RU",
+        "CU",
+        "IR",
+        "KP"
+      ],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "perks"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "Individuals who are residents of, or Organizations domiciled in, a country, state, province or territory where the laws of the United States or local law prohibits participating or receiving a prize in the Hackathon (including, but not limited to, Brazil, Quebec, Russia, Crimea, Cuba, Iran, and North Korea and any other country which is comprehensively sanctioned by the U.S. Treasury’s Office of Foreign Assets Control)",
+          "sourceUrl": "https://cloud9.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "no_cost",
+          "quote": "NO PURCHASE OR PAYMENT NECESSARY TO ENTER OR WIN.",
+          "sourceUrl": "https://cloud9.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Individuals who are at least the age of majority where they reside as of the time of entry",
+          "sourceUrl": "https://cloud9.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Registration and Submission Period: November 17, 2026 (11:00 am Pacific Time) – January 12, 2027 (11:00 am Pacific Time)",
+          "sourceUrl": "https://cloud9.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline: Jan 12, 2027 @ 2:00pm EST",
+          "sourceUrl": "https://cloud9.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "cash prize pool of $25,000",
+          "sourceUrl": "https://cloud9.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+      "category": "hackathon",
+      "name": "Ultimate AI Game Hackathon",
+      "organizer": null,
+      "host": "Starfield Labs",
+      "url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+      "applyUrl": null,
+      "rewardText": "PS5 Pro + GTA VI (no cash)",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-31T22:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "Open to everyone, anywhere in the world.",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "perks"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Deadline: Sun, 31 Jan 2027, 22:59 UTC (23:59 CET).",
+          "sourceUrl": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "no_cost",
+          "quote": "Yes. Joining is free.",
+          "sourceUrl": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Open to everyone, anywhere in the world.",
+          "sourceUrl": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Loot drop: PS5 Pro + GTA VI + ElevenLabs Pro for every member of the winning team",
+          "sourceUrl": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Anyone 18 or older.",
+          "sourceUrl": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://t.me/contest/464",
+      "category": "bounty",
+      "name": "Telegram Ambassador Contest",
+      "organizer": null,
+      "host": "t.me",
+      "url": "https://t.me/contest/464",
+      "applyUrl": null,
+      "rewardText": "$200,000 prize fund. Qualifying videos may share the pool. Virality is the core criterion.",
+      "rewardNote": "The source calls this a prize fund and does not say the amount is cash.",
+      "rewardUsd": null,
+      "sharedPool": true,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-31T19:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": "Video",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Prize Fund: $200,000",
+          "sourceUrl": "https://tg.me/contest/464",
+          "source": "public-page",
+          "sourceName": null
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "rewardUsd",
+        "rewardKinds",
+        "rewardText",
+        "rewardNote"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://x.com/Miora_Design/status/2133638357666156818",
+      "category": "bounty",
+      "name": "Cheer with Miora: Holiday AI Creator Contest",
+      "organizer": null,
+      "host": "x.com",
+      "url": "https://x.com/Miora_Design/status/2133638357666156818",
+      "applyUrl": null,
+      "rewardText": "$10,000 cash prize pool across Drama and Social Media tracks",
+      "rewardNote": null,
+      "rewardUsd": 10000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-10T15:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": "AI",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://higgsfield.ai/contests/arena-zero",
+      "category": "bounty",
+      "name": "Arena Zero Contest",
+      "organizer": "Higgsfield",
+      "host": "higgsfield.ai",
+      "url": "https://higgsfield.ai/contests/arena-zero",
+      "applyUrl": null,
+      "rewardText": "$50,000 prize; other places are Higgsfield credits.",
+      "rewardNote": "The contest page lists a $50,000 prize and does not say the amount is cash.",
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-06T22:00:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": "Enter from any country where local law permits contests.",
+      "bountyType": "AI",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "You have until Jan 6, 22:00 UTC.",
+          "sourceUrl": "https://higgsfield.ai/contests/arena-zero",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Enter from any country where local law permits contests.",
+          "sourceUrl": "https://higgsfield.ai/contests/arena-zero",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Entrants must be 18 or older.",
+          "sourceUrl": "https://higgsfield.ai/contests/arena-zero",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "rewardUsd",
+        "rewardKinds",
+        "rewardText",
+        "rewardNote"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": [
+        "$50,000 cash prize"
+      ]
+    },
+    {
+      "id": "bounty:https://www.topview.ai/activity/topview-happywan-challenge",
+      "category": "bounty",
+      "name": "Topview AI Action: Alibaba Cloud AI Film Awards",
+      "organizer": null,
+      "host": "topview.ai",
+      "url": "https://www.topview.ai/activity/topview-happywan-challenge",
+      "applyUrl": null,
+      "rewardText": "$200,000 prize pool, including $20,000 in Topview cash categories and 200,000 Topview credits.",
+      "rewardNote": "The $200,000 figure is the overall prize pool, not a confirmed cash total. Topview's independent categories offer $20,000 in cash. Free-credit applications close 31 December 2026 at 23:59 UTC.",
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-12T23:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "Creators worldwide to submit outstanding AI films.",
+      "bountyType": "AI",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "inviting creators worldwide to submit outstanding AI films.",
+          "sourceUrl": "https://www.topview.ai/activity/topview-happywan-challenge",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "$200,000 cash prizes + 200,000 Topview credits",
+          "sourceUrl": "https://www.topview.ai/activity/topview-happywan-challenge",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Topview’s independent categories offer $20,000 in cash prizes.",
+          "sourceUrl": "https://www.topview.ai/activity/topview-happywan-challenge",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Submissions closeJan 12, 2027",
+          "sourceUrl": "https://www.topview.ai/activity/topview-happywan-challenge",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": "2026-12-31T23:59:00.000Z",
+      "entryCloseLabel": "Credit applications close",
+      "curatedLocks": [
+        "rewardUsd",
+        "advertisedUsd",
+        "rewardKinds",
+        "rewardText",
+        "rewardNote",
+        "entryCloseAt",
+        "entryCloseLabel"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": [
+        "Credit applications closeDec 31, 202623:59 · UTC"
+      ]
+    },
+    {
+      "id": "bounty:https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+      "category": "bounty",
+      "name": "PicLumen x HappyWan AI Video Contest",
+      "organizer": null,
+      "host": "piclumen.com",
+      "url": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+      "applyUrl": null,
+      "rewardText": "$2,250 cash + 190,000 Lumens ($1,500 grand prize)",
+      "rewardNote": null,
+      "rewardUsd": 2250,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-14T15:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": "Anyone aged 18 or older with a valid PicLumen account can participate, provided their country or region is eligible for PicLumen services and prize distribution.",
+      "bountyType": "AI",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": 3709.88,
+      "rewardKinds": [
+        "cash",
+        "credits"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Entries close in15d 08h 10m 04s(Jan 15, 00:00 (UTC+8))",
+          "sourceUrl": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "advertised",
+          "quote": "Total Prizes Worth $3,709.88",
+          "sourceUrl": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "no_cost",
+          "quote": "The contest is free to enter. No paid membership or purchase is required.",
+          "sourceUrl": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Anyone aged 18 or older with a valid PicLumen account can participate, provided their country or region is eligible for PicLumen services and prize distribution.",
+          "sourceUrl": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "$2,250 in cash + 190,000 Lumens",
+          "sourceUrl": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Anyone aged 18 or older",
+          "sourceUrl": "https://www.piclumen.com/piclumen-happywan-creator-challenge/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://cascadestudio.ai/competition",
+      "category": "bounty",
+      "name": "Cascade Greenlight Competition",
+      "organizer": null,
+      "host": "cascadestudio.ai",
+      "url": "https://cascadestudio.ai/competition",
+      "applyUrl": null,
+      "rewardText": "$65,000 cash across four winners: 1st $30,000, 2nd $20,000, 3rd $10,000, Fan Favourite $5,000, plus Cascade credits",
+      "rewardNote": "$65,000 cash across four winners: 1st $30,000, 2nd $20,000, 3rd $10,000, Fan Favourite $5,000, plus Cascade credits",
+      "rewardUsd": 65000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-19T19:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": "Open except named excluded countries, including Brazil, Italy, Russia and mainland China.",
+      "bountyType": "AI",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "exclude",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [
+        "CU",
+        "IR",
+        "KP",
+        "SY",
+        "RU",
+        "BY",
+        "CN",
+        "BR",
+        "IT"
+      ],
+      "advertisedUsd": 100000,
+      "rewardKinds": [
+        "cash",
+        "credits"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Four winners will be greenlit, each receiving a cash prize and a Cascade production package of credits and marketing support",
+          "sourceUrl": "https://cascadestudio.ai/competition",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "advertised",
+          "quote": "$100,000",
+          "sourceUrl": "https://cascadestudio.ai/competition",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Tuesday 19 January 2027 Submission Deadline: 11:59pm GST (UTC+4)",
+          "sourceUrl": "https://cascadestudio.ai/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "The competition isn't open to anyone living in, or located at the time of entry in, Cuba, Iran, North Korea, Syria, Russia, Belarus, Crimea or other Russian-occupied areas of Ukraine, mainland China, Brazil or Italy, or to anyone on a UN, UAE, UK, EU or US sanctions list.",
+          "sourceUrl": "https://cascadestudio.ai/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "1st Prize: $30,000",
+          "sourceUrl": "https://cascadestudio.ai/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "**2nd Prize:** **$20,000**",
+          "sourceUrl": "https://cascadestudio.ai/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "**3rd Prize (Podium Placed): $10,000**",
+          "sourceUrl": "https://cascadestudio.ai/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "**Fan Favourite: $5,000**",
+          "sourceUrl": "https://cascadestudio.ai/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "no_cost",
+          "quote": "Entry is free. No paid Cascade subscription required;",
+          "sourceUrl": "https://cascadestudio.ai/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "You must be 18 or older to enter.",
+          "sourceUrl": "https://cascadestudio.ai/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "rewardText",
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://aif.runwayml.com/",
+      "category": "bounty",
+      "name": "Runway AI Festival 2027",
+      "organizer": "Film",
+      "host": "aif.runwayml.com",
+      "url": "https://aif.runwayml.com/",
+      "applyUrl": null,
+      "rewardText": "$100,000 cash plus Runway credits: Grand Prix $50,000, Gold $25,000, Silver $10,000, two Honoree awards of $5,000, and five Merit awards of $1,000.",
+      "rewardNote": "Cash is $100,000. The official terms put the total prize value, including credits, at $127,000.",
+      "rewardUsd": 100000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-04-05T16:00:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": "Open except residents of Cuba, Iran, North Korea, Russia, Syria, and the Crimea, Donetsk and Luhansk regions of Ukraine.",
+      "bountyType": "AI",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "exclude",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [
+        "CU",
+        "IR",
+        "KP",
+        "RU",
+        "SY"
+      ],
+      "advertisedUsd": 127000,
+      "rewardKinds": [
+        "cash",
+        "credits"
+      ],
+      "catches": [],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Submit byApril 5, 202712:00 PM ET",
+          "sourceUrl": "https://aif.runwayml.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "$50,000 cash",
+          "sourceUrl": "https://aiff.runwayml.com/terms-film",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "prize",
+          "quote": "$25,000 cash",
+          "sourceUrl": "https://aiff.runwayml.com/terms-film",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "advertised",
+          "quote": "The total ARV of all the prizes is $127,000.00.",
+          "sourceUrl": "https://aiff.runwayml.com/terms-film",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "eligibility",
+          "quote": "AIF is not open to residents of Cuba, Iran, North Korea, Russia, Syria, the Crimea, Donetsk People’s Republic, and Luhansk People’s Republic regions of the Ukraine, or any other jurisdiction where AIF would be restricted or prohibited by law.",
+          "sourceUrl": "https://aiff.runwayml.com/terms-film",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "no_cost",
+          "quote": "NO PURCHASE NECESSARY AND NO ENTRY FEE, PAYMENT OR PROOF OF PURCHASE IS NECESSARY TO PARTICIPATE.",
+          "sourceUrl": "https://aiff.runwayml.com/terms-film",
+          "source": "public-page",
+          "sourceName": null
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "rewardUsd",
+        "advertisedUsd",
+        "rewardKinds",
+        "rewardText",
+        "rewardNote",
+        "eligibilityScope",
+        "includeCountries",
+        "includeRegions",
+        "excludeCountries",
+        "eligibility",
+        "noCostToEnter"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://www.chromaawards.com/",
+      "category": "bounty",
+      "name": "Chroma Awards Season 2",
+      "organizer": "ElevenLabs",
+      "host": "chromaawards.com",
+      "url": "https://www.chromaawards.com/",
+      "applyUrl": null,
+      "rewardText": "Season 2 community awards $25,750.",
+      "rewardNote": "Season 2 community awards $25,750. All-season historical totals and last-season submission counts are not used.",
+      "rewardUsd": 25750,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-08T07:45:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": "AI",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "SubmissionsNowOpen Oct 19 · Close Jan 7",
+          "sourceUrl": "https://www.chromaawards.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Prize Total $25,750",
+          "sourceUrl": "https://www.chromaawards.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://flick.art/festival/rules",
+      "category": "bounty",
+      "name": "Flick AI Film Festival 2027",
+      "organizer": "Flick",
+      "host": "flick.art",
+      "url": "https://flick.art/festival/rules",
+      "applyUrl": null,
+      "rewardText": "$27,500 cash: Best Film $10,000, Best Animation $5,000, Best Direction $2,500, five more awards $2,000 each",
+      "rewardNote": "$27,500 cash: Best Film $10,000, Best Animation $5,000, Best Direction $2,500, five more awards $2,000 each",
+      "rewardUsd": 27500,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-16T07:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "The Festival is open to filmmakers worldwide, except where prohibited by law.",
+      "bountyType": "AI",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "credits",
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "The Festival is open to filmmakers worldwide, except where prohibited by law.",
+          "sourceUrl": "https://flick.art/festival/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Best Animation | 1 | $5,000 cash, bonus Flick credits, and a mentorship session.",
+          "sourceUrl": "https://flick.art/festival/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Submission deadline | January 15, 2027, 11:59 PM PT",
+          "sourceUrl": "https://flick.art/festival/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "no_cost",
+          "quote": "Free to submit. Free to attend the virtual premiere.",
+          "sourceUrl": "https://flick.art/festival/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "rewardText"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://monica.cash/creator-challenge/seasons/money-in-motion",
+      "category": "bounty",
+      "name": "Monica Creator Challenge S2: Money in Motion",
+      "organizer": null,
+      "host": "monica.cash",
+      "url": "https://monica.cash/creator-challenge/seasons/money-in-motion",
+      "applyUrl": null,
+      "rewardText": "₦30M season pool (₦25M main: 1st ₦2M; 60 finalists ₦250K each) + ₦5M side quests",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-05T22:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": "Video",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "₦30,000,000 in Season 2 rewards.",
+          "sourceUrl": "https://monica.cash/creator-challenge/seasons/money-in-motion",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline 5 January 2027, 11:59 pm WAT",
+          "sourceUrl": "https://monica.cash/creator-challenge/seasons/money-in-motion",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "You must be at least 18 years old to participate.",
+          "sourceUrl": "https://monica.cash/creator-challenge/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://creators.pandar.ng/",
+      "category": "bounty",
+      "name": "Pandar #FlipTheStory Video Bounty",
+      "organizer": null,
+      "host": "creators.pandar.ng",
+      "url": "https://creators.pandar.ng/",
+      "applyUrl": null,
+      "rewardText": "$10,000 total across 25 winners (paid as naira value into a Pandar wallet)",
+      "rewardNote": null,
+      "rewardUsd": 10000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-15T22:59:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": "Creators from any country can enter. Must be at least 18.",
+      "bountyType": "Video",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        },
+        {
+          "kind": "no_ai",
+          "label": "No AI-generated videos or stories"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "$10,000 total prize pool",
+          "sourceUrl": "https://creators.pandar.ng/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Submissions close: 15 January 2027, 11:59 PM (WAT).",
+          "sourceUrl": "https://creators.pandar.ng/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "You must be at least 18. Creators from any country can enter.",
+          "sourceUrl": "https://creators.pandar.ng/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "You must be at least 18.",
+          "sourceUrl": "https://creators.pandar.ng/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:no_ai",
+          "quote": "AI-generated videos and stories are not allowed.",
+          "sourceUrl": "https://creators.pandar.ng/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+      "category": "bounty",
+      "name": "TokenPocket Holiday Creator Challenge",
+      "organizer": "TokenPocket_TP",
+      "host": "Superteam Earn",
+      "url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+      "applyUrl": null,
+      "rewardText": "1,000 USDC across 30 winners (1st 150, 2nd 100, 3rd 70, 4th–10th 40, 20 bonus × 20)",
+      "rewardNote": null,
+      "rewardUsd": 1000,
+      "sharedPool": false,
+      "count": 952,
+      "countLabel": "submissions",
+      "countSource": "public-api",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-01-04T15:59:59.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": "worldwide",
+      "eligibility": "Global",
+      "bountyType": "Content",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "\"region\":\"Global\"",
+          "sourceUrl": "https://superteam.fun/api/listings/details/tokenpocket-holiday-creator-challenge",
+          "source": "public-api",
+          "sourceName": "Superteam Earn API"
+        },
+        {
+          "field": "deadline",
+          "quote": "Submission deadline: January 4, 2027, at 23:59 (UTC+8)",
+          "sourceUrl": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "1,000 USDC prize pool across 30 winners",
+          "sourceUrl": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://x.com/pviumapp/status/2129818242671661272",
+      "category": "bounty",
+      "name": "Pvium P2ID Video Campaign",
+      "organizer": null,
+      "host": "x.com",
+      "url": "https://x.com/pviumapp/status/2129818242671661272",
+      "applyUrl": null,
+      "rewardText": "$5,000 campaign: top 3 videos share $1,500 + daily rewards up to $100",
+      "rewardNote": null,
+      "rewardUsd": 5000,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": "Video",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://scribble.network/bounties/moi-tech",
+      "category": "bounty",
+      "name": "MOI x Scribble: Mandate Agent Permissions Bounty",
+      "organizer": "MOI",
+      "host": "scribble.network",
+      "url": "https://scribble.network/bounties/moi-tech",
+      "applyUrl": null,
+      "rewardText": "$500 USDC across 9 creators (1st–2nd $75, 3rd–9th $50)",
+      "rewardNote": null,
+      "rewardUsd": 500,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-08T23:59:00.000+01:00",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": "AI",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "The pool is $500, split across 9 creators.",
+          "sourceUrl": "https://scribble.network/bounties/moi-tech",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline: January 8, 2027",
+          "sourceUrl": "https://scribble.network/bounties/moi-tech",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
+      "category": "bounty",
+      "name": "Build Station: Winter Challenge | Race Updates",
+      "organizer": "Superteam Vietnam",
+      "host": "Superteam Earn",
+      "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
+      "applyUrl": null,
+      "rewardText": "1,000 USDC across 15 winners (5 standout × 100, 10 highlights × 50)",
+      "rewardNote": null,
+      "rewardUsd": 1000,
+      "sharedPool": false,
+      "count": 227,
+      "countLabel": "submissions",
+      "countSource": "public-api",
+      "countObservedAt": "2026-12-29T22:37:50.345Z",
+      "deadline": "2027-01-19T16:59:59.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": "worldwide",
+      "eligibility": "Global",
+      "bountyType": "Video",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": "Join at least one Winter Challenge workshop, live build, or mentoring session, or register a product and build with Superteam Vietnam support.",
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "\"region\":\"Global\"",
+          "sourceUrl": "https://superteam.fun/api/listings/details/build-station-winter-challenge-race-updates",
+          "source": "public-api",
+          "sourceName": "Superteam Earn API"
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline: 19 January 2027, 11:59 PM Vietnam time (UTC+7).",
+          "sourceUrl": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "1,000 USDC · 15 winners · Videos up to 2 minutes · Unlimited updates",
+          "sourceUrl": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "bounty:https://dorahacks.io/hackathon/solieum-testnet-bounty/detail",
+      "category": "bounty",
+      "name": "Solieum Testnet Builder Bounty",
+      "organizer": null,
+      "host": "DoraHacks",
+      "url": "https://dorahacks.io/hackathon/solieum-testnet-bounty/detail",
+      "applyUrl": null,
+      "rewardText": "300 USDC: 1st $125, 2nd $75, 3rd $50, and 2 × $25 for friction or bug reports",
+      "rewardNote": null,
+      "rewardUsd": 300,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-25T18:29:00.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": null,
+      "eligibility": "People in OFAC-sanctioned countries or regions cannot receive prizes.",
+      "bountyType": "Dev",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": "Public repo and demo video. Original work only. People in OFAC-sanctioned countries or regions cannot receive prizes. Testnet coins only.",
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "exclude",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "no_ai",
+          "label": "No AI-generated work"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "People in OFAC-sanctioned countries or regions cannot receive prizes.",
+          "sourceUrl": "https://dorahacks.io/hackathon/solieum-testnet-bounty/detail",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Prizes (US$300 total, paid in USDC by Solieum)",
+          "sourceUrl": "https://dorahacks.io/hackathon/solieum-testnet-bounty/detail",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Submissions open 5 January 2027 and close 25 January 2027.",
+          "sourceUrl": "https://dorahacks.io/hackathon/solieum-testnet-bounty/detail",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:no_ai",
+          "quote": "AI-generated work is not allowed: submissions written or coded by AI tools (ChatGPT, Claude, Copilot and similar) will be disqualified.",
+          "sourceUrl": "https://dorahacks.io/hackathon/solieum-testnet-bounty/detail",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://ambassador.helalabs.com",
+      "category": "ambassador",
+      "name": "HeLa Ambassador Program",
+      "organizer": "HeLa",
+      "host": "ambassador.helalabs.com",
+      "url": "https://ambassador.helalabs.com",
+      "applyUrl": "https://ambassador.helalabs.com",
+      "rewardText": "Token rewards / redeemable points post-TGE (site); free AI API credits (starter pack) and revenue share on credit referrals (form); swag, OG NFTs, event access, speaker slots. Not a fixed salary.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "Open to all backgrounds, students, developers, creators, and professionals globally.",
+      "bountyType": null,
+      "ambassadorCategory": "L1 / L2",
+      "payTypes": [
+        "Tokens",
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "Token rewards / redeemable points post-TGE (site); free AI API credits (starter pack) and revenue share on credit referrals (form); swag, OG NFTs, event access, speaker slots. Not a fixed salary.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "tokens",
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "Eligibility: Open to all backgrounds, students, developers, creators, and professionals globally.",
+          "sourceUrl": "https://ambassador.helalabs.com",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "not fixed salaries.",
+          "sourceUrl": "https://ambassador.helalabs.com",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://forms.gle/HmgDKbcRTexjmbVaA",
+      "category": "ambassador",
+      "name": "LBank Mutuals Creator & Ambassador Program",
+      "organizer": "LBank Mutuals Creator &",
+      "host": "forms.gle",
+      "url": "https://forms.gle/HmgDKbcRTexjmbVaA",
+      "applyUrl": "https://forms.gle/HmgDKbcRTexjmbVaA",
+      "rewardText": "Backed by a $1M Creator Fund: referral commissions and milestone incentives tailored per partnership; trading fee perks, selected airdrops/Earn access, early product access, swag, events. Amounts not fixed.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "Consumer / Exchange",
+      "payTypes": [
+        "Cash",
+        "Perks"
+      ],
+      "paySummary": "Backed by a $1M Creator Fund: referral commissions and milestone incentives tailored per partnership; trading fee perks, selected airdrops/Earn access, early product access, swag, events. Amounts not fixed.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "$1M Creator Fund",
+          "sourceUrl": "https://forms.gle/HmgDKbcRTexjmbVaA",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://form.typeform.com/to/jewlqU53",
+      "category": "ambassador",
+      "name": "HeyGen Ambassador Program",
+      "organizer": "HeyGen",
+      "host": "heygen.com",
+      "url": "https://www.heygen.com/geniverse/ambassador-program",
+      "applyUrl": "https://form.typeform.com/to/jewlqU53",
+      "rewardText": "Complimentary HeyGen generative credits; grants to sponsor AI video workshops/events; official ambassador badge; private ambassador community; featuring opportunities.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "rolling",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "Complimentary HeyGen generative credits; grants to sponsor AI video workshops/events; official ambassador badge; private ambassador community; featuring opportunities.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Applications are reviewed on a rolling basis, typically within 4 weeks of submission.",
+          "sourceUrl": "https://www.heygen.com/geniverse/ambassador-program",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://partners.dub.co/boat/apply",
+      "category": "ambassador",
+      "name": "Boat Ambassador Program",
+      "organizer": "Boat",
+      "host": "boat.dev",
+      "url": "https://boat.dev/ambassadors",
+      "applyUrl": "https://partners.dub.co/boat/apply",
+      "rewardText": "25% of what referred customers pay Boat for 12 months (paid monthly via Dub) + $100/month in Boat compute credits + 40 free credits per referred signup.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": "You live in a country where Dub can pay you.",
+      "bountyType": null,
+      "ambassadorCategory": "DevTools / Infra",
+      "payTypes": [
+        "Cash",
+        "Credits"
+      ],
+      "paySummary": "25% of what referred customers pay Boat for 12 months (paid monthly via Dub) + $100/month in Boat compute credits + 40 free credits per referred signup.",
+      "requirements": "Already an ambassador for another provider? Say so when you apply. Ambassadors who switch may get a higher credit allowance. Leave the other program before you join. Boat Ambassadors do not take paid deals (sponsorships, ambassador or affiliate programs, paid posts) from competing services, as the terms define them.",
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "credits"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Say a customer you bring stays on the $20 plan for a year. Their first month is $10, so you earn $2.50. After that you earn $5 a month.",
+          "sourceUrl": "https://boat.dev/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "You live in a country where Dub can pay you.",
+          "sourceUrl": "https://boat.dev/terms/ambassador#s-1-6",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "You are 18 or older.",
+          "sourceUrl": "https://boat.dev/terms/ambassador#s-1-6",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://factory.com/ambassador",
+      "category": "ambassador",
+      "name": "Factory Guild",
+      "organizer": "Factory Guild",
+      "host": "factory.com",
+      "url": "https://factory.com/ambassador",
+      "applyUrl": "https://factory.com/ambassador",
+      "rewardText": "Droid credits: full Max plan as Apprentice, Ultra as Craftsman, unlimited as Artisan; mentorship, swag kits, early access, Guild Slack; Artisan adds conference travel stipend and hiring fast-track.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "Droid credits: full Max plan as Apprentice, Ultra as Craftsman, unlimited as Artisan; mentorship, swag kits, early access, Guild Slack; Artisan adds conference travel stipend and hiring fast-track.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits",
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://studio.tripo3d.ai/sitehost-pages/ambassador-program/apply.html",
+      "category": "ambassador",
+      "name": "Tripo Ambassador Program",
+      "organizer": "Tripo",
+      "host": "studio.tripo3d.ai",
+      "url": "https://studio.tripo3d.ai/sitehost-pages/ambassador-program/program.html",
+      "applyUrl": "https://studio.tripo3d.ai/sitehost-pages/ambassador-program/apply.html",
+      "rewardText": "Event budget support up to $5,000 (tailored to city and scale); complimentary Tripo credits for attendees; merch, prizes and awards; official channel exposure. Individual ambassador pay not stated.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "Yes. We welcome creators and builders from every corner of the world.",
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "Event budget support up to $5,000 (tailored to city and scale); complimentary Tripo credits for attendees; merch, prizes and awards; official channel exposure. Individual ambassador pay not stated.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits",
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "Can I join from anywhere? Yes. We welcome creators and builders from every corner of the world.",
+          "sourceUrl": "https://studio.tripo3d.ai/sitehost-pages/ambassador-program/program.html",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://apply.coffer.so/ambassadors",
+      "category": "ambassador",
+      "name": "Coffer Ambassador Program",
+      "organizer": "Coffer",
+      "host": "apply.coffer.so",
+      "url": "https://apply.coffer.so/ambassadors",
+      "applyUrl": "https://apply.coffer.so/ambassadors",
+      "rewardText": "Monthly USDC rewards (base amount not published) + $20 for every real liquidity provider you bring in; private circle of Solana LPs and creators.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "DeFi / Perps",
+      "payTypes": [
+        "Cash"
+      ],
+      "paySummary": "Monthly USDC rewards (base amount not published) + $20 for every real liquidity provider you bring in; private circle of Solana LPs and creators.",
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "USDC Monthly rewards +$20 For every real LP you bring Private circle Of Solana LPs and creators",
+          "sourceUrl": "https://apply.coffer.so/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://www.kimi.ai/activities/surveys/ambassador",
+      "category": "ambassador",
+      "name": "Kimi Ambassador Program",
+      "organizer": "Kimi",
+      "host": "kimi.ai",
+      "url": "https://www.kimi.ai/activities/surveys/ambassador",
+      "applyUrl": "https://www.kimi.ai/activities/surveys/ambassador",
+      "rewardText": "Kimi API credits, ambassador resources and community support; early access to new models/features; co-creation sessions with the Kimi team; official-channel recognition. Credit amount not stated.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "Kimi API credits, ambassador resources and community support; early access to new models/features; co-creation sessions with the Kimi team; official-channel recognition. Credit amount not stated.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://www.context.dev/ambassadors",
+      "category": "ambassador",
+      "name": "Context.dev Ambassadors",
+      "organizer": "Context.dev",
+      "host": "context.dev",
+      "url": "https://www.context.dev/ambassadors",
+      "applyUrl": "https://www.context.dev/ambassadors",
+      "rewardText": "100,000 promotional API credits every 30 days while active (up to 3 allocations in a 90-day pilot); private Discord, technical feedback, early access where available.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": "worldwide",
+      "eligibility": "Developers, technical creators, and community organizers worldwide, subject to our service eligibility.",
+      "bountyType": null,
+      "ambassadorCategory": "DevTools / Infra",
+      "payTypes": [
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "100,000 promotional API credits every 30 days while active (up to 3 allocations in a 90-day pilot); private Discord, technical feedback, early access where available.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Get 100,000 API credits a month during a 90-day pilot.",
+          "sourceUrl": "https://www.context.dev/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Developers, technical creators, and community organizers worldwide, subject to our service eligibility.",
+          "sourceUrl": "https://www.context.dev/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://docs.google.com/forms/d/e/1FAIpQLScWWbdz1exTmOb7o62r884k7GK_ckVOX4-GRlDSQh-rr5LZdQ/viewform",
+      "category": "ambassador",
+      "name": "Command Code Ambassadors",
+      "organizer": "Command Code",
+      "host": "docs.google.com",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScWWbdz1exTmOb7o62r884k7GK_ckVOX4-GRlDSQh-rr5LZdQ/viewform",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScWWbdz1exTmOb7o62r884k7GK_ckVOX4-GRlDSQh-rr5LZdQ/viewform?fbzx=7030827276566909539",
+      "rewardText": "Monthly Command Code credits; event costs covered for meetups/workshops/hackathons; early access to features/models; ambassador merch; private Discord with the team. Free to join, unpaid role.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": "The program is global; content in your own language is welcome.",
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "Monthly Command Code credits; event costs covered for meetups/workshops/hackathons; early access to features/models; ambassador merch; private Discord with the team. Free to join, unpaid role.",
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits",
+        "perks"
+      ],
+      "catches": [
+        {
+          "kind": "unpaid_work",
+          "label": "Unpaid role"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "Yes. The program is global, and content in your own language is welcome.",
+          "sourceUrl": "https://commandcode.ai/community/ambassadors",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "no_cost",
+          "quote": "It is free to join and not a paid role.",
+          "sourceUrl": "https://commandcode.ai/community/ambassadors",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:unpaid_work",
+          "quote": "It is free to join and not a paid role.",
+          "sourceUrl": "https://commandcode.ai/community/ambassadors",
+          "source": "public-page",
+          "sourceName": null
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "eligibilityScope",
+        "includeCountries",
+        "includeRegions",
+        "excludeCountries",
+        "eligibility",
+        "noCostToEnter",
+        "rewardKinds",
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://www.computesdk.com/ambassadors",
+      "category": "ambassador",
+      "name": "ComputeSDK Ambassador Program",
+      "organizer": "ComputeSDK",
+      "host": "computesdk.com",
+      "url": "https://www.computesdk.com/ambassadors",
+      "applyUrl": "https://www.computesdk.com/ambassadors",
+      "rewardText": "$100 sandbox credits to start (any of 35+ providers via the router); monthly top-ups by posts/views: $250/month as Builder, $500/month + co-marketing as Lead. Unpaid (credits only).",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "DevTools / Infra",
+      "payTypes": [
+        "Credits"
+      ],
+      "paySummary": "$100 sandbox credits to start (any of 35+ providers via the router); monthly top-ups by posts/views: $250/month as Builder, $500/month + co-marketing as Lead. Unpaid (credits only).",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://okx-events.typeform.com/to/QYbKuc2Q",
+      "category": "ambassador",
+      "name": "OKX Emerging Creator Hub",
+      "organizer": "OKX Emerging Creator Hub",
+      "host": "okx-events.typeform.com",
+      "url": "https://okx-events.typeform.com/to/QYbKuc2Q",
+      "applyUrl": "https://okx-events.typeform.com/to/QYbKuc2Q",
+      "rewardText": "Up to $200 per eligible content piece (max 4/month) + up to $600/month Growth Performance Reward (tied to new/active traders and volume)",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "rolling",
+      "format": null,
+      "region": null,
+      "eligibility": "Open to creators in selected countries, including Nigeria.",
+      "bountyType": null,
+      "ambassadorCategory": "Consumer / Exchange",
+      "payTypes": [
+        "Cash"
+      ],
+      "paySummary": "Up to $200 per eligible content piece (max 4/month) + up to $600/month Growth Performance Reward (tied to new/active traders and volume)",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "include",
+      "includeCountries": [
+        "AO",
+        "BF",
+        "BI",
+        "CM",
+        "TD",
+        "CD",
+        "GQ",
+        "ET",
+        "GM",
+        "GH",
+        "GN",
+        "CI",
+        "KE",
+        "LS",
+        "LR",
+        "MW",
+        "ML",
+        "MZ",
+        "NA",
+        "NE",
+        "NG",
+        "RW",
+        "SN",
+        "SL",
+        "SO",
+        "ZA",
+        "SZ",
+        "TG",
+        "UG",
+        "ZM",
+        "ZW",
+        "BT",
+        "BD",
+        "MV",
+        "MN",
+        "PK",
+        "LK",
+        "AL",
+        "AD",
+        "BA",
+        "GI",
+        "GG",
+        "JE",
+        "MK",
+        "ME",
+        "RS",
+        "CH",
+        "NZ"
+      ],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Applications are accepted continuously and reviewed in monthly batches.",
+          "sourceUrl": "https://okx-events.typeform.com/to/QYbKuc2Q",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Open for selected countries only",
+          "sourceUrl": "https://www.okx.com/fr/campaigns/create-grow-earn-with-okx",
+          "source": "public-page",
+          "sourceName": null
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "eligibilityScope",
+        "includeCountries",
+        "includeRegions",
+        "excludeCountries",
+        "eligibility",
+        "payTypes",
+        "rewardKinds"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://docs.google.com/forms/d/e/1FAIpQLSd5u5dzFwWewcJ1h7fU206nRVFrO5MnUh4WYBlEdJJgvlj2ow/viewform",
+      "category": "ambassador",
+      "name": "Akash Student Ambassador Program",
+      "organizer": "Akash Student",
+      "host": "docs.google.com",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5u5dzFwWewcJ1h7fU206nRVFrO5MnUh4WYBlEdJJgvlj2ow/viewform",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd5u5dzFwWewcJ1h7fU206nRVFrO5MnUh4WYBlEdJJgvlj2ow/viewform?fbzx=-6063516091490010303",
+      "rewardText": "Free Akash Console credits to deploy apps/APIs/AI models; eligibility for bounties ($$) for high-impact contributions; swag, mentorship, event support, recognition (form describes it as a volunteer program)",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "rolling",
+      "format": null,
+      "region": null,
+      "eligibility": "The Akash Ambassador Program is for students who want to ship.",
+      "bountyType": null,
+      "ambassadorCategory": "DevTools / Infra",
+      "payTypes": [
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "Free Akash Console credits to deploy apps/APIs/AI models; eligibility for bounties ($$) for high-impact contributions; swag, mentorship, event support, recognition (form describes it as a volunteer program)",
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits"
+      ],
+      "catches": [
+        {
+          "kind": "students_only",
+          "label": "Students only"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Be eligible for bounties ($$) for high-impact contributions",
+          "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd5u5dzFwWewcJ1h7fU206nRVFrO5MnUh4WYBlEdJJgvlj2ow/viewform",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Rolling applications + short interview process",
+          "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd5u5dzFwWewcJ1h7fU206nRVFrO5MnUh4WYBlEdJJgvlj2ow/viewform",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:students_only",
+          "quote": "The Akash Ambassador Program is for students who want to ship.",
+          "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd5u5dzFwWewcJ1h7fU206nRVFrO5MnUh4WYBlEdJJgvlj2ow/viewform",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "The Akash Ambassador Program is for students who want to ship.",
+          "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd5u5dzFwWewcJ1h7fU206nRVFrO5MnUh4WYBlEdJJgvlj2ow/viewform",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://forms.gle/21pJ2SuK69tw81L27",
+      "category": "ambassador",
+      "name": "LearnWay Ambassador Program",
+      "organizer": "LearnWay",
+      "host": "forms.gle",
+      "url": "https://forms.gle/21pJ2SuK69tw81L27",
+      "applyUrl": "https://forms.gle/21pJ2SuK69tw81L27",
+      "rewardText": "Monthly stipend (amount not published) + performance-based bonuses; leadership/professional development",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "Africa / Regional",
+      "payTypes": [
+        "Cash"
+      ],
+      "paySummary": "Monthly stipend (amount not published) + performance-based bonuses; leadership/professional development",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://docs.google.com/forms/d/e/1FAIpQLSdKV_L1Xk6tEEsuVBqhsTntYTi5zGctz6wvEZK6LOfrj_Hvkw/viewform",
+      "category": "ambassador",
+      "name": "ETC Ambassador Program",
+      "organizer": "ETC",
+      "host": "docs.google.com",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdKV_L1Xk6tEEsuVBqhsTntYTi5zGctz6wvEZK6LOfrj_Hvkw/viewform",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdKV_L1Xk6tEEsuVBqhsTntYTi5zGctz6wvEZK6LOfrj_Hvkw/viewform",
+      "rewardText": "Task points redeemable in ETC (1 point = 1 ETC, subject to quarterly review) after a one-month probation; quarterly sprint bonuses; quarterly Top Ambassador gets conference ticket or gift box; student Top Ambassadors get an EGD recommendation letter",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "L1 / L2",
+      "payTypes": [
+        "Tokens"
+      ],
+      "paySummary": "Task points redeemable in ETC (1 point = 1 ETC, subject to quarterly review) after a one-month probation; quarterly sprint bonuses; quarterly Top Ambassador gets conference ticket or gift box; student Top Ambassadors get an EGD recommendation letter",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://anysphere.typeform.com/campus-spring27",
+      "category": "ambassador",
+      "name": "Grok Campus Lead",
+      "organizer": "Grok Campus Lead",
+      "host": "anysphere.typeform.com",
+      "url": "https://anysphere.typeform.com/campus-spring27",
+      "applyUrl": "https://anysphere.typeform.com/campus-spring27",
+      "rewardText": "All-expenses-paid SF kick-off trip (Jan 29–31, 2027); campus event funding, supplies & swag; reimbursed travel to one verified hackathon; 1 year X Ultra; early feature access; private Slack + monthly AMAs with SpaceXSI",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-06T08:00:00.000Z",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Perks"
+      ],
+      "paySummary": "All-expenses-paid SF kick-off trip (Jan 29–31, 2027); campus event funding, supplies & swag; reimbursed travel to one verified hackathon; 1 year X Ultra; early feature access; private Slack + monthly AMAs with SpaceXSI",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [
+        {
+          "kind": "students_only",
+          "label": "Current university students only"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "Applications are due on Tuesday, January 5th at midnight PST.",
+          "sourceUrl": "https://anysphere.typeform.com/campus-spring27",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:students_only",
+          "quote": "You must be a current university student",
+          "sourceUrl": "https://grok.com/campus-leads",
+          "source": "public-page",
+          "sourceName": null
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://calen.finance/ambassadors/apply",
+      "category": "ambassador",
+      "name": "Calen Campus Ambassador Programme",
+      "organizer": "Calen Campus",
+      "host": "calen.finance",
+      "url": "https://calen.finance/ambassadors/apply",
+      "applyUrl": "https://calen.finance/ambassadors/apply",
+      "rewardText": "Cash prizes, merch, certificate, possible paid internships/scholarships, mentorship, event invites. No fixed stipend published.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-20T23:59:00.000+01:00",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "Africa / Regional",
+      "payTypes": [
+        "Cash",
+        "Perks"
+      ],
+      "paySummary": "Cash prizes, merch, certificate, possible paid internships/scholarships, mentorship, event invites. No fixed stipend published.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds",
+        "rewardText",
+        "paySummary"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://www.firecrawl.dev/ambassadors",
+      "category": "ambassador",
+      "name": "Firecrawl Ambassadors",
+      "organizer": "Firecrawl",
+      "host": "firecrawl.dev",
+      "url": "https://www.firecrawl.dev/ambassadors",
+      "applyUrl": "https://www.firecrawl.dev/ambassadors",
+      "rewardText": "500K–1M credits/year, monthly prizes in cash, gear or bonus credits, and funded events.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "DevTools / Infra",
+      "payTypes": [
+        "Credits",
+        "Cash",
+        "Perks"
+      ],
+      "paySummary": "500K–1M credits/year, monthly prizes in cash, gear or bonus credits, and funded events.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits",
+        "cash",
+        "perks",
+        "funding"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Start with 500K credits/year (250K per 6-month term, released monthly while active)",
+          "sourceUrl": "https://www.firecrawl.dev/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Active ambassadors qualify for recurring contests, standout quality spotlights, and Ambassador of the Month rewards in cash, gear, or bonus credits.",
+          "sourceUrl": "https://www.firecrawl.dev/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "rewardText",
+        "paySummary",
+        "rewardKinds",
+        "payTypes"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://stellar.gitbook.io/ambassador-program/get-involved/become-an-ambassador",
+      "category": "ambassador",
+      "name": "Stellar Ambassador Program",
+      "organizer": "Stellar",
+      "host": "stellar.gitbook.io",
+      "url": "https://stellar.gitbook.io/ambassador-program/get-involved/become-an-ambassador",
+      "applyUrl": "https://stellar.gitbook.io/ambassador-program/get-involved/become-an-ambassador",
+      "rewardText": "Chapter support + Instawards (small builder grants via local chapters) and a path to Stellar Community Fund; no fixed stipend published",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": "Excludes citizens or residents of Cuba, Iran, North Korea, Russian-controlled regions of Ukraine, and other OFAC-sanctioned places.",
+      "bountyType": null,
+      "ambassadorCategory": "L1 / L2",
+      "payTypes": [
+        "Perks"
+      ],
+      "paySummary": "Chapter support + Instawards (small builder grants via local chapters) and a path to Stellar Community Fund; no fixed stipend published",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "exclude",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [
+        "CU",
+        "IR",
+        "KP"
+      ],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "Not be a citizen of, located in, or otherwise normally residing in Cuba, Iran, North Korea, any Russian-controlled region of Ukraine, or any other country or region subject to sanctions by the US Department of Treasury Office of Foreign Asset Control (“OFAC”), as may be updated from time to time;",
+          "sourceUrl": "https://stellar.gitbook.io/ambassador-program/resources/terms-and-conditions/eligibility-requirements",
+          "source": "public-page",
+          "sourceName": null
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds",
+        "eligibilityScope",
+        "includeCountries",
+        "includeRegions",
+        "excludeCountries",
+        "eligibility"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+      "category": "ambassador",
+      "name": "Bybit Ambassador Program",
+      "organizer": "Bybit",
+      "host": "announcements.bybit.com",
+      "url": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+      "applyUrl": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+      "rewardText": "Monthly base reward (amount not publicly disclosed); early product briefs; exclusive merch; learning resources",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": "Applicants must be aged 18 or older and can apply from eligible regions.",
+      "bountyType": null,
+      "ambassadorCategory": "Consumer / Exchange",
+      "payTypes": [
+        "Undisclosed"
+      ],
+      "paySummary": "Monthly base reward (amount not publicly disclosed); early product briefs; exclusive merch; learning resources",
+      "requirements": "Applicants must be aged 18 or older and can apply from eligible regions, with a Bybit account, a solid understanding of our products/the finance market, and a passion for nurturing positive communities across multiple platforms. Experience in community support, moderation or hosting experience, clear and friendly communication skills, and availability to support the community in a specific timezone. The account must be at least six months old, have at least 400 genuine followers, and show at least three original posts per week over the past three months, averaging at least five meaningful engagements per post. Applicants must have the capacity to publish at least five useful, original posts per week for ongoing assignments.",
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        },
+        {
+          "kind": "follower_minimum",
+          "label": "At least 400 genuine followers"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Monthly base reward.",
+          "sourceUrl": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "Applicants must be aged 18 or older and can apply from eligible regions",
+          "sourceUrl": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Applicants must be aged 18 or older",
+          "sourceUrl": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:follower_minimum",
+          "quote": "have at least 400 genuine followers",
+          "sourceUrl": "https://announcements.bybit.com/article/ambassador-program-become-the-voice-of-bybit--art8ae981087ce6/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds",
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://forms.gle/5CoeJu2wBhqMmnwm6",
+      "category": "ambassador",
+      "name": "Vent Campus Ambassador Program",
+      "organizer": "Vent Campus",
+      "host": "forms.gle",
+      "url": "https://forms.gle/5CoeJu2wBhqMmnwm6",
+      "applyUrl": "https://forms.gle/5CoeJu2wBhqMmnwm6",
+      "rewardText": "Monthly stipend up to ₦250,000 + performance cash bonuses, Vent merch, possible internship",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": "University students across Nigeria.",
+      "bountyType": null,
+      "ambassadorCategory": "Africa / Regional",
+      "payTypes": [
+        "Cash",
+        "Perks"
+      ],
+      "paySummary": "Monthly stipend up to ₦250,000 + performance cash bonuses, Vent merch, possible internship",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "include",
+      "includeCountries": [
+        "NG"
+      ],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "perks"
+      ],
+      "catches": [
+        {
+          "kind": "students_only",
+          "label": "University students only"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "The program is open to university students across Nigeria who are:",
+          "sourceUrl": "https://blog.vent.africa/join-the-vent-campus-ambassador-program/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:students_only",
+          "quote": "The program is open to university students across Nigeria who are:",
+          "sourceUrl": "https://blog.vent.africa/join-the-vent-campus-ambassador-program/",
+          "source": "public-page",
+          "sourceName": null
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "eligibilityScope",
+        "includeCountries",
+        "includeRegions",
+        "excludeCountries",
+        "eligibility",
+        "rewardKinds",
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://forms.gle/UPjnopVhACiTa8my7",
+      "category": "ambassador",
+      "name": "AAIF Ambassador Program 2027",
+      "organizer": "AAIF 2027",
+      "host": "forms.gle",
+      "url": "https://forms.gle/UPjnopVhACiTa8my7",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdVJO5Q0Lhp4ehXiGuUa7NnjbZLYsYH_8-ngqyOovFD3cl8NQ/viewform?fbzx=-2338622193714001305",
+      "rewardText": "Recognition, private ambassador Discord, briefings with leadership, swag, VIP event access; no cash stipend published",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-08T23:59:00.000+01:00",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Perks"
+      ],
+      "paySummary": "Recognition, private ambassador Discord, briefings with leadership, swag, VIP event access; no cash stipend published",
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://www.circle.com/developer-ambassador-application",
+      "category": "ambassador",
+      "name": "Circle Developer Ambassador",
+      "organizer": "Circle Developer",
+      "host": "circle.com",
+      "url": "https://www.circle.com/developer-ambassador-application",
+      "applyUrl": "https://www.circle.com/developer-ambassador-application",
+      "rewardText": "Official recognition, meetup/workshop backing, direct feedback loop with Circle; pay not publicly disclosed",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "DevTools / Infra",
+      "payTypes": [
+        "Perks"
+      ],
+      "paySummary": "Official recognition, meetup/workshop backing, direct feedback loop with Circle; pay not publicly disclosed",
+      "requirements": null,
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://partners.dub.co/instabox/apply",
+      "category": "ambassador",
+      "name": "InstaBox Ambassador Program",
+      "organizer": "InstaBox",
+      "host": "partners.dub.co",
+      "url": "https://partners.dub.co/instabox/apply",
+      "applyUrl": "https://partners.dub.co/instabox/apply",
+      "rewardText": "$20–$500/mo compute credits (apply form says at least $100/mo, up to $1,000 on request); 15–25% referral revenue share for 12 months",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Cash",
+        "Credits"
+      ],
+      "paySummary": "At least $100/month in compute credits, up to $1,000 on request, plus 25% referral commission for one year.",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "credits"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Earn 25% per salefor 1 year",
+          "sourceUrl": "https://partners.dub.co/instabox/apply",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes",
+        "rewardKinds",
+        "paySummary",
+        "rewardText"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://forms.gle/xA892m93c3AFmCr16",
+      "category": "ambassador",
+      "name": "QuantArc Ambassador Program",
+      "organizer": "QuantArc",
+      "host": "forms.gle",
+      "url": "https://forms.gle/xA892m93c3AFmCr16",
+      "applyUrl": "https://forms.gle/xA892m93c3AFmCr16",
+      "rewardText": "Rewards and payouts scaled by contribution (amount not disclosed); private ambassador channel; early feature access",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-14T23:59:00.000+01:00",
+      "deadlineKind": "date",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "DeFi / Perps",
+      "payTypes": [
+        "Perks"
+      ],
+      "paySummary": "Rewards and payouts scaled by contribution (amount not disclosed); private ambassador channel; early feature access",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://capy.ai/ambassadors",
+      "category": "ambassador",
+      "name": "Capy Ambassadors",
+      "organizer": "Capy",
+      "host": "capy.ai",
+      "url": "https://capy.ai/ambassadors",
+      "applyUrl": "https://capy.ai/ambassadors#apply",
+      "rewardText": "Free Capy Max plan ($200 value at Ambassador level; $500 at Lead), early access, event swag/budget",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Perks"
+      ],
+      "paySummary": "Free Capy Max plan ($200 value at Ambassador level; $500 at Lead), early access, event swag/budget",
+      "requirements": "Developers who build with Capy and want to help other developers use it.",
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Ambassadors get Capy Max, $200.",
+          "sourceUrl": "https://capy.ai/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://docs.google.com/forms/d/e/1FAIpQLScM_PLZ9A6FglzHTHIST7-Q27Iifze5ynOxeVOv-Yil8hBexA/viewform",
+      "category": "ambassador",
+      "name": "ALPHEA Ambassador Program",
+      "organizer": "ALPHEA",
+      "host": "docs.google.com",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScM_PLZ9A6FglzHTHIST7-Q27Iifze5ynOxeVOv-Yil8hBexA/viewform",
+      "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScM_PLZ9A6FglzHTHIST7-Q27Iifze5ynOxeVOv-Yil8hBexA/viewform?fbzx=3681515289137979710",
+      "rewardText": "Not publicly disclosed (third-party posts mention future rewards)",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "rolling",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Undisclosed"
+      ],
+      "paySummary": "Not publicly disclosed (third-party posts mention future rewards)",
+      "requirements": "Active on X (minimum 300 followers) and willing to be present daily in Discord and Telegram. Comfortable explaining AI infrastructure, distributed networks, and crypto in plain language. Can follow community rules. Bonus if you have mod experience, can make simple graphics, memes, or short videos, or have helped newcomers with wallets and Web3 basics.",
+      "checkedByFirecrawl": true,
+      "checkedAt": "2026-12-29T22:37:50.345Z",
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [
+        {
+          "kind": "follower_minimum",
+          "label": "At least 300 X followers"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "deadline",
+          "quote": "We review on a rolling basis and will reach out if there's a fit.",
+          "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLScM_PLZ9A6FglzHTHIST7-Q27Iifze5ynOxeVOv-Yil8hBexA/viewform",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:follower_minimum",
+          "quote": "Active on X (minimum 300 followers) and willing to be present daily in Discord and Telegram.",
+          "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLScM_PLZ9A6FglzHTHIST7-Q27Iifze5ynOxeVOv-Yil8hBexA/viewform",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "catches"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://cyfrin.typeform.com/ambassadors",
+      "category": "ambassador",
+      "name": "Cyfrin / Updraft Ambassador Program",
+      "organizer": "Cyfrin / Updraft",
+      "host": "cyfrin.typeform.com",
+      "url": "https://cyfrin.typeform.com/ambassadors",
+      "applyUrl": "https://cyfrin.typeform.com/ambassadors",
+      "rewardText": "Education resources, early course access, ambassador badge, network; pay not publicly disclosed",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "DevTools / Infra",
+      "payTypes": [
+        "Perks"
+      ],
+      "paySummary": "Education resources, early course access, ambassador badge, network; pay not publicly disclosed",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "payTypes"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://forms.gle/64hymQaaSAKLpipT8",
+      "category": "ambassador",
+      "name": "De¹ Ambassador Program",
+      "organizer": "De¹",
+      "host": "forms.gle",
+      "url": "https://forms.gle/64hymQaaSAKLpipT8",
+      "applyUrl": "https://forms.gle/64hymQaaSAKLpipT8",
+      "rewardText": "Future rewards subject to eligibility and program terms; amount not disclosed",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "DeFi / Perps",
+      "payTypes": [
+        "Undisclosed"
+      ],
+      "paySummary": "Future rewards subject to eligibility and program terms; amount not disclosed",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://vara.network/ambassadors/apply",
+      "category": "ambassador",
+      "name": "Vara Network Ambassador Program",
+      "organizer": "Vara Network",
+      "host": "vara.network",
+      "url": "https://vara.network/ambassadors/apply",
+      "applyUrl": "https://vara.network/ambassadors/apply",
+      "rewardText": "Task-based incentives (discretionary), possible conference tickets, event support, merch",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": null,
+      "bountyType": null,
+      "ambassadorCategory": "L1 / L2",
+      "payTypes": [
+        "Perks"
+      ],
+      "paySummary": "Task-based incentives (discretionary), possible conference tickets, event support, merch",
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "hackathon:https://dorahacks.io/hackathon/bytex-trading-engine/detail",
+      "category": "hackathon",
+      "name": "Bytex Open-Source Trading Engine Hackathon",
+      "organizer": null,
+      "host": "DoraHacks",
+      "url": "https://dorahacks.io/hackathon/bytex-trading-engine/detail",
+      "applyUrl": null,
+      "rewardText": "1,500 USDT: run report $5 x 40, strategy $50 x 15, indicator $50 x 4, exchange sandbox $20 x 6, volume bonus $100/$60/$40/$15/$15",
+      "rewardNote": "1,500 USDT: run report $5 x 40, strategy $50 x 15, indicator $50 x 4, exchange sandbox $20 x 6, volume bonus $100/$60/$40/$15/$15",
+      "rewardUsd": 1500,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": "2027-01-06T23:59:00.000Z",
+      "deadlineKind": "date",
+      "format": "remote",
+      "region": null,
+      "eligibility": "Anyone with a GitHub account they actually use",
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": "Join the Bytex Discord to receive any reward. One GitHub account per person. No KYC.",
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "unknown",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "Prize Pool\n\n1,500 USD",
+          "sourceUrl": "https://dorahacks.io/hackathon/bytex-trading-engine/detail",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline 2027/01/06 18:59",
+          "sourceUrl": "https://dorahacks.io/hackathon/bytex-trading-engine/detail",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [
+        "rewardText"
+      ],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://geekflare.com/ambassadors/",
+      "category": "ambassador",
+      "name": "Geekflare Ambassador Program",
+      "organizer": "Geekflare",
+      "host": "geekflare.com",
+      "url": "https://geekflare.com/ambassadors/",
+      "applyUrl": "https://geekflare.com/ambassadors/",
+      "rewardText": "50,000 API credits every 30 days while active, up to 150,000 over a 90-day pilot; early access; team feedback. Credits, not cash.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": "Developers, technical writers, creators and community organisers anywhere. No minimum follower count.",
+      "bountyType": null,
+      "ambassadorCategory": "DevTools / Infra",
+      "payTypes": [
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "50,000 API credits every 30 days while active, up to 150,000 over a 90-day pilot; early access; team feedback. Credits, not cash.",
+      "requirements": "Apply with a free Geekflare account. One Geekflare contribution every 30 days.",
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits"
+      ],
+      "catches": [],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "Developers, technical writers, creators and community organisers anywhere",
+          "sourceUrl": "https://geekflare.com/ambassadors/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "id": "ambassador:https://claude.com/community/ambassadors",
+      "category": "ambassador",
+      "name": "Claude Community Ambassadors",
+      "organizer": "Claude Community",
+      "host": "claude.com",
+      "url": "https://claude.com/community/ambassadors",
+      "applyUrl": "https://claude.com/community/ambassadors",
+      "rewardText": "No direct payment. Monthly API credits, event funding, pre-release access, swag, and recognition.",
+      "rewardNote": null,
+      "rewardUsd": null,
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "deadline": null,
+      "deadlineKind": "unpublished",
+      "format": null,
+      "region": null,
+      "eligibility": "The program is global and we actively prioritize geographic diversity.",
+      "bountyType": null,
+      "ambassadorCategory": "AI / Agents",
+      "payTypes": [
+        "Credits",
+        "Perks"
+      ],
+      "paySummary": "No direct payment. Monthly API credits, event funding, pre-release access, swag, and recognition.",
+      "requirements": "No cost to join. Lead a community and have hands-on building experience with Claude.",
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "eligibilityScope": "worldwide",
+      "includeCountries": [],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "credits",
+        "perks"
+      ],
+      "catches": [],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "There’s no direct payment. You get monthly API credits, event funding, pre-release access, Builders Council participation, swag, and recognition from Anthropic.",
+          "sourceUrl": "https://claude.com/community/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "No. The program is global and we actively prioritize geographic diversity. Multiple Ambassadors can operate in the same city.",
+          "sourceUrl": "https://claude.com/community/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "no_cost",
+          "quote": "No. Event sponsorship, API credits, swag, resources, and more are all provided at no cost to you.",
+          "sourceUrl": "https://claude.com/community/ambassadors",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "organizer": null,
+      "applyUrl": null,
+      "rewardNote": "Partner credits are separate from the $50,000 cash prize and are not counted as cash.",
+      "sharedPool": false,
+      "count": 3182,
+      "countLabel": "participants",
+      "countSource": "public-page",
+      "countObservedAt": null,
+      "format": "remote",
+      "region": null,
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "deadlineKind": "date",
+      "eligibilityScope": "include",
+      "includeCountries": [
+        "AR",
+        "AU",
+        "AT",
+        "BE",
+        "BG",
+        "CA",
+        "CL",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GI",
+        "GR",
+        "IS",
+        "IN",
+        "ID",
+        "IE",
+        "IL",
+        "IT",
+        "JP",
+        "LV",
+        "LI",
+        "LT",
+        "LU",
+        "MY",
+        "MT",
+        "MX",
+        "ME",
+        "MA",
+        "NL",
+        "NZ",
+        "MK",
+        "NO",
+        "OM",
+        "PL",
+        "PT",
+        "RO",
+        "RS",
+        "SG",
+        "SK",
+        "SI",
+        "ZA",
+        "KR",
+        "ES",
+        "SE",
+        "CH",
+        "TW",
+        "TH",
+        "GB",
+        "US",
+        "VG"
+      ],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "credits"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "$ 50,000 in cash",
+          "sourceUrl": "https://nebiusaibuilderhackathon.devpost.com/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline: Mar 11, 2027 @ 12:00pm PST",
+          "sourceUrl": "https://nebiusaibuilderhackathon.devpost.com/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "eligibility",
+          "quote": "residents of one of the following countries: Argentina, Australia, Austria, Belgium, Bulgaria, Canada (excluding Quebec), Chile, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Gibraltar, Greece, Iceland, India, Indonesia, Ireland, Israel, Italy, Japan, Latvia, Liechtenstein, Lithuania, Luxembourg, Malaysia, Malta, Mexico, Montenegro, Morocco, Netherlands, New Zealand, North Macedonia, Norway, Oman, Poland, Portugal, Romania, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sweden, Switzerland, Taiwan, Thailand, United Kingdom, United States of America, and Virgin Islands (U.S.)",
+          "sourceUrl": "https://nebiusaibuilderhackathon.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "no_cost",
+          "quote": "NO PURCHASE OR PAYMENT NECESSARY TO ENTER OR WIN.",
+          "sourceUrl": "https://nebiusaibuilderhackathon.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Individuals who are at least the age of majority where they reside as of the time of entry",
+          "sourceUrl": "https://nebiusaibuilderhackathon.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "prize",
+          "quote": "$50,000 in cash",
+          "sourceUrl": "https://nebiusaibuilderhackathon.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "Mar 11, 2027 @ 3:00pm EST",
+          "sourceUrl": "https://nebiusaibuilderhackathon.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "advertised",
+          "quote": "$5,000 in Tavily credits (approximate retail value (ARV) $5,000 USD; no cash value)",
+          "sourceUrl": "https://nebiusaibuilderhackathon.devpost.com/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "id": "hackathon:https://nebiusaibuilderhackathon.devpost.com/",
+      "category": "hackathon",
+      "name": "Nebius AI Builder Hackathon",
+      "host": "Devpost",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "rewardText": "$50,000 cash, plus partner credits",
+      "rewardUsd": 50000,
+      "deadline": "2027-03-11T20:00:00.000Z",
+      "eligibility": "Residents of the eligible countries listed in the official rules, including Morocco and South Africa. Nigeria is not on that list.",
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "organizer": null,
+      "applyUrl": null,
+      "rewardNote": "$66,000 in cash prizes. The page also lists $100,000 in credits, a Mac Mini and travel stipends.",
+      "sharedPool": false,
+      "count": 2370,
+      "countLabel": "participants",
+      "countSource": "public-page",
+      "countObservedAt": null,
+      "format": "remote",
+      "region": null,
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": null,
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "deadlineKind": "date",
+      "eligibilityScope": "include",
+      "includeCountries": [
+        "US",
+        "CA",
+        "GB",
+        "CH",
+        "TR",
+        "AL",
+        "AD",
+        "AM",
+        "BA",
+        "GE",
+        "XK",
+        "MD",
+        "MC",
+        "ME",
+        "MK",
+        "SM",
+        "RS",
+        "UA",
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE",
+        "IS",
+        "LI",
+        "NO"
+      ],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash",
+        "credits",
+        "perks"
+      ],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit"
+        },
+        {
+          "kind": "in_person",
+          "label": "Invited finalists attend finale in California"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "$ 66,000 in cash",
+          "sourceUrl": "https://pico-space-program.devpost.com/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline: Feb 1, 2027 @ 12:00pm PST",
+          "sourceUrl": "https://pico-space-program.devpost.com/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "eligibility",
+          "quote": "Open to individuals 18+ in the US, Canada (excl. Quebec), EU/EEA, UK, Switzerland, Türkiye, Albania, Andorra, Armenia, Bosnia and Herzegovina, Georgia, Kosovo, Moldova, Monaco, Montenegro, North Macedonia, San Marino, Serbia and Ukraine.",
+          "sourceUrl": "https://pico-space-program.devpost.com/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "no_cost",
+          "quote": "NO PURCHASE OR PAYMENT NECESSARY TO ENTER OR WIN.",
+          "sourceUrl": "https://pico-space-program.devpost.com/rules",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Ages 18+ only",
+          "sourceUrl": "https://pico-space-program.devpost.com/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:in_person",
+          "quote": "will be invited to present their projects live at the PICO Space Program finale in California in February 2027",
+          "sourceUrl": "https://pico-space-program.devpost.com/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "Deadline: Feb 1, 2027 @ 3:00pm EST",
+          "sourceUrl": "https://pico-space-program.devpost.com/",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "Total value of all prizes: $66,000 (USD).",
+          "sourceUrl": "https://pico-space-program.devpost.com/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "eligibility",
+          "quote": "legal residents of the United States, Canada (excluding Quebec)",
+          "sourceUrl": "https://pico-space-program.devpost.com/rules",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "id": "hackathon:https://pico-space-program.devpost.com/",
+      "category": "hackathon",
+      "name": "Build with AI - PICO Space Program",
+      "host": "Devpost",
+      "url": "https://pico-space-program.devpost.com/",
+      "rewardText": "$66,000 cash, plus credits and perks",
+      "rewardUsd": 66000,
+      "deadline": "2027-02-01T20:00:00.000Z",
+      "eligibility": "Legal residents of the United States, Canada excluding Quebec, the EU or EEA, the United Kingdom, Switzerland, Turkiye, and named European countries.",
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "organizer": null,
+      "applyUrl": "https://luma.com/0np2h0pp",
+      "rewardNote": "20 January 2027 is the submission and demo day. Project submissions are not open yet.",
+      "sharedPool": false,
+      "count": null,
+      "countLabel": null,
+      "countSource": null,
+      "countObservedAt": null,
+      "format": "remote",
+      "region": null,
+      "bountyType": null,
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": "Project submissions are not open yet. Join requests are open on Luma and need host approval.",
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "deadlineKind": "date",
+      "eligibilityScope": "include",
+      "includeCountries": [
+        "NG"
+      ],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [],
+      "catches": [
+        {
+          "kind": "age_limit",
+          "label": "Age limit: 18+"
+        }
+      ],
+      "noCostToEnter": true,
+      "receipts": [
+        {
+          "field": "eligibility",
+          "quote": "A free, fully virtual AI hackathon across Nigeria, 18–20 January 2027.",
+          "sourceUrl": "https://africoders.com/challenges/december-ai-build-challenge-38",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "no_cost",
+          "quote": "Free to participate. Open to people aged 18 or older.",
+          "sourceUrl": "https://africoders.com/challenges/december-ai-build-challenge-38",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:age_limit",
+          "quote": "Open to people aged 18 or older.",
+          "sourceUrl": "https://africoders.com/challenges/december-ai-build-challenge-38",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "eligibility",
+          "quote": "Africoders Network is inviting adult builders across Nigeria’s 36 states and the Federal Capital Territory. Free to participate. Open to people aged 18 or older.",
+          "sourceUrl": "https://africoders.com/challenges/december-ai-build-challenge-38",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "deadline",
+          "quote": "18–20 January 2027",
+          "sourceUrl": "https://africoders.com/challenges/december-ai-build-challenge-38",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "id": "hackathon:https://africoders.com/challenges/december-ai-build-challenge-38",
+      "category": "hackathon",
+      "name": "Africoders AI Build Challenge",
+      "host": "africoders.com",
+      "url": "https://africoders.com/challenges/december-ai-build-challenge-38",
+      "rewardText": "Prize not stated",
+      "rewardUsd": null,
+      "deadline": "2027-01-20T22:59:00.000Z",
+      "eligibility": "Adult builders across Nigeria. Free to join. Ages 18+.",
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    },
+    {
+      "organizer": "Superteam UK",
+      "applyUrl": null,
+      "rewardNote": null,
+      "sharedPool": false,
+      "count": 0,
+      "countLabel": "submissions",
+      "countSource": "public-page",
+      "countObservedAt": null,
+      "format": "remote",
+      "region": null,
+      "bountyType": "Content",
+      "ambassadorCategory": null,
+      "payTypes": [],
+      "paySummary": null,
+      "requirements": "Interns complete at least 10 hours of work. Most placements are unpaid.",
+      "checkedByFirecrawl": false,
+      "checkedAt": null,
+      "deadlineKind": "date",
+      "eligibilityScope": "include",
+      "includeCountries": [
+        "GB"
+      ],
+      "includeRegions": [],
+      "excludeCountries": [],
+      "advertisedUsd": null,
+      "rewardKinds": [
+        "cash"
+      ],
+      "catches": [
+        {
+          "kind": "unpaid_work",
+          "label": "Unpaid work required"
+        }
+      ],
+      "noCostToEnter": null,
+      "receipts": [
+        {
+          "field": "prize",
+          "quote": "1,000 USDG",
+          "sourceUrl": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "eligibility",
+          "quote": "This listing is only open for people in United Kingdom",
+          "sourceUrl": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "catch:unpaid_work",
+          "quote": "Most placements are unpaid, but successful interns can apply to this bounty for financial compensation.",
+          "sourceUrl": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups/",
+          "source": "public-page",
+          "sourceName": null
+        },
+        {
+          "field": "deadline",
+          "quote": "\"deadline\":\"2027-02-13T23:59:59.000Z\"",
+          "sourceUrl": "https://superteam.fun/api/listings/details/superteam-uk-internships-with-startups",
+          "source": "public-api",
+          "sourceName": "Superteam Earn API"
+        },
+        {
+          "field": "eligibility",
+          "quote": "\"region\":\"United Kingdom\"",
+          "sourceUrl": "https://superteam.fun/api/listings/details/superteam-uk-internships-with-startups",
+          "source": "public-api",
+          "sourceName": "Superteam Earn API"
+        },
+        {
+          "field": "eligibility",
+          "quote": "This listing is only open for people in United Kingdom",
+          "sourceUrl": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "prize",
+          "quote": "1,000USDG",
+          "sourceUrl": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        },
+        {
+          "field": "catch:unpaid_work",
+          "quote": "Most placements are unpaid, but successful interns can apply to this bounty for financial compensation.",
+          "sourceUrl": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
+          "source": "firecrawl",
+          "sourceName": "Firecrawl"
+        }
+      ],
+      "id": "bounty:https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
+      "category": "bounty",
+      "name": "Superteam UK Internships with Startups",
+      "host": "Superteam Earn",
+      "url": "https://superteam.fun/earn/listing/superteam-uk-internships-with-startups",
+      "rewardText": "1,000 USDG",
+      "rewardUsd": 1000,
+      "deadline": "2027-02-13T23:59:59.000Z",
+      "eligibility": "This listing is only open for people in United Kingdom.",
+      "entryCloseAt": null,
+      "entryCloseLabel": null,
+      "curatedLocks": [],
+      "rejectedCatches": [],
+      "rejectedReceiptQuotes": []
+    }
+  ],
+  "curationVersion": 2
+}

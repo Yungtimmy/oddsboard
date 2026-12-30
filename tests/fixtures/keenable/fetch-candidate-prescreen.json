@@ -1,0 +1,227 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://api.keenable.ai/v1/fetch",
+    "body": {
+      "urls": [
+        "https://hackout-branchout.devpost.com/rules",
+        "https://frost-byte.devpost.com/rules",
+        "https://innovation-ai.devpost.com/rules",
+        "https://superteam.fun/earn/listing/solrouter-ship-with-encrypted-ai",
+        "https://scribble.network/bounties/bob-20-bank-of-bitcoin",
+        "https://geekflare.com/ambassadors",
+        "https://docs.mistral.ai/community",
+        "https://enter.converge.ai/ambassador"
+      ],
+      "content": {
+        "prompt": "Determine whether this specific opportunity is open as of 29 December 2026, free to enter, fully remote, and open worldwide. Extract only facts stated on the page. Use null when the page does not say.",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "deadline": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "status_evidence": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reward": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "entry_cost": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "location_and_eligibility": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "name",
+            "deadline",
+            "status_evidence",
+            "reward",
+            "entry_cost",
+            "location_and_eligibility"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "retrieval": {
+        "max_age_hours": 24
+      }
+    }
+  },
+  "status": 200,
+  "rate_limit_headers": {},
+  "response": {
+    "id": "fch_fold-manuel-ata-halter-pliant-adder-aias-live",
+    "status": "ok",
+    "results": [
+      {
+        "url": "https://hackout-branchout.devpost.com/rules",
+        "title": "HackOut! 2027",
+        "content": "#### HackOut! 2027 Official Rules\n\nHackOut! 2027 (\"the event\") is organized and sponsored by BranchOut! Veritas Education Leaders (\"BranchOut!\"), a nonprofit organization, 1751 Pinnacle Drive #600, McLean, VA 22102, USA. By registering, participants agree to these Rules and to the HackOut! Terms and Conditions. The full documents are linked here: [Official Rules](https://docs.google.com/document/d/1CjJ4FEhgmiGnAXqDaOI51oUryiK2orufnMXMqqFqJPE/edit?usp=sharing) and [Terms and Conditions](https://docs.google.com/document/d/1z2ajPezszZYX1mRWleuF8Z3XzwK1l2yVULpF7z9hCn4/edit?usp=sharing). These Rules summarize the Official Rules and are intended to match them exactly. If they ever differ, the Offi",
+        "structured": {
+          "deadline": "January 31, 2027",
+          "entry_cost": null,
+          "location_and_eligibility": "Students from any country may participate where the law allows. Residents of countries or regions subject to U.S. sanctions, and anyone participation would be unlawful for, are not eligible. Must be between 13 and 18 years old at registration and enrolled in high school (grades 9-12).",
+          "name": "HackOut! 2027",
+          "reward": "$3,000 total in cash prizes (Grand Prize: $1,000; Category Winner: $300 each for five categories; Community Impact Award: $500)",
+          "status_evidence": "Registration period: November 1, 2026, through January 1, 2027"
+        },
+        "status": "ok",
+        "usage": {
+          "credits": 1,
+          "paid": false
+        }
+      },
+      {
+        "url": "https://frost-byte.devpost.com/rules",
+        "title": "FrostByte",
+        "content": "#### Dates\n\nHacking runs January 2, 2027, 10:00 AM Pacific through January 16, 2027, 11:45 PM Pacific. Judging runs January 17–18, and winners are announced January 18.\n\n#### Eligibility\n\nOpen to students in grades 6–12 from anywhere in the world. Participants under 18 need a parent or guardian's permission. Teams of up to 4, or build solo. Entry is free.\n\n#### Project and Submission Requirements\n\n- All code must be written during the event. Open-source libraries and APIs are allowed.\n- AI tools are allowed. List every AI tool and dataset you used in your submission.\n- Projects are student prototypes, not medical advice or diagnosis tools. Never use real patient data.\n- Submissions are due J",
+        "structured": {
+          "deadline": "January 16 at 11:45 PM Pacific",
+          "entry_cost": "Free",
+          "location_and_eligibility": "Open to students in grades 6-12 from anywhere in the world",
+          "name": null,
+          "reward": "$1,000 in prizes from Vraelis ($500 in cash and $500 in Vraelis credits), 1 year of YouLearn Pro for 1st, 2nd and 3rd place team members, and CodeCrafters VIP membership for 1st, 2nd and 3rd place team members",
+          "status_evidence": "Hacking runs January 2, 2027, 10:00 AM Pacific through January 16, 2027, 11:45 PM Pacific."
+        },
+        "status": "ok",
+        "usage": {
+          "credits": 1,
+          "paid": false
+        }
+      },
+      {
+        "url": "https://innovation-ai.devpost.com/rules",
+        "title": "Innovation AI",
+        "content": "1. Submit a complete project on Devpost before **January 22, 2027 at 9:00 PM PKT (UTC+5)**. Every submission must include:\n   1. **Project Name & Tagline:** A concise name and a one-line summary of what it does.\n   2. **Project Description:** The problem you are solving, who it is for, how it works, and how you built it.\n   3. **Working Project:** A live demo URL (web or mobile app) or downloadable build that judges can test directly.\n   4. **Demo Video (3 minutes max):** A public YouTube or Vimeo video showing the problem, a live walkthrough of the working product, and a brief overview of the build.\n   5. **Public Code Repository:** A public GitHub (or equivalent) repository with a README e",
+        "structured": {
+          "deadline": "January 22, 2027 at 9:00 PM PKT (UTC+5)",
+          "entry_cost": null,
+          "location_and_eligibility": null,
+          "name": null,
+          "reward": null,
+          "status_evidence": "Submit a complete project on Devpost before January 22, 2027 at 9:00 PM PKT (UTC+5)."
+        },
+        "status": "ok",
+        "usage": {
+          "credits": 1,
+          "paid": false
+        }
+      },
+      {
+        "url": "https://superteam.fun/earn/listing/solrouter-ship-with-encrypted-ai",
+        "title": "Solrouter: Ship With Encrypted AI | Superteam Earn",
+        "content": "| 500USDC Total Prizes | | |\n|---|---|---|\n| 350 USDC 1st 100 USDC 2nd 50 USDC 3rd | | |\n\n42\n\nSUBMISSIONS\n\nSyncing...\n\nREMAINING\n\n![](https://res.cloudinary.com/dgvnuwspr/image/upload/v1773744321/listing-description/e0upe3n4g7w182qp4xwa.webp)\n\n## About the Bounty\n\nSolRouter lets developers and agents run AI queries that no one else can read. Prompts are encrypted before they leave the device, processed inside isolated hardware, and routed through decentralized infrastructure on Solana. It's built for anything where the query itself is sensitive: trading strategies, portfolio research, competitive analysis, agent workflows with wallet access. The SDK and agent framework are live.\n\nThis bounty",
+        "structured": {
+          "deadline": null,
+          "entry_cost": null,
+          "location_and_eligibility": null,
+          "name": "500USDC Total Prizes",
+          "reward": "350 USDC 1st 100 USDC 2nd 50 USDC 3rd",
+          "status_evidence": null
+        },
+        "status": "ok",
+        "usage": {
+          "credits": 1,
+          "paid": false
+        }
+      },
+      {
+        "url": "https://scribble.network/bounties/bob-20-bank-of-bitcoin",
+        "title": "Scribble X BOB 2.0 (Bank of Bitcoin)",
+        "content": "Expired\n\n294\n\n![BOB 2.0 (Bank of Bitcoin)](https://pbs.twimg.com/profile_images/2059549829164855301/by0eotgw_400x400.jpg)\n\n# BOB 2.0 (Bank of Bitcoin)\n\nThe Bank of Bitcoin. Swap, save, earn and borrow - all on Bitcoin rails.\n\n$1000 USDC\n\n[Enter Bounty](https://creators.scribble.network/bounties/bob-20-bank-of-bitcoin)\n\n![YouTube](https://scribble.network/assets/bounties/youtubeicon.png)\n\n![Instagram](https://scribble.network/assets/bounties/instagramIcon.png)\n\n![Medium](https://scribble.network/assets/bounties/mediumicon.png)\n\n![Paragraph](https://scribble.network/assets/bounties/paragraphicon.png)\n\n![Substack](https://scribble.network/assets/bounties/substackIcon.png)\n\n![Reddit](https://scr",
+        "structured": {
+          "deadline": "August 1, 2026",
+          "entry_cost": "free",
+          "location_and_eligibility": "worldwide",
+          "name": "BOB 2.0 (Bank of Bitcoin)",
+          "reward": "$1,000 USDC",
+          "status_evidence": "Expired"
+        },
+        "status": "ok",
+        "usage": {
+          "credits": 1,
+          "paid": false
+        }
+      },
+      {
+        "url": "https://geekflare.com/ambassadors/",
+        "title": "Geekflare Ambassador Program",
+        "content": "# Become a Geekflare ambassador\n\nBuild with the Geekflare APIs and share what you make. Ambassadors get 50,000 credits every month while they stay active, for a 90-day pilot.\n\n## What you get\n\n- 50,000 credits every 30 days while you are active, up to 150,000 over the pilot\n- Early access to new APIs and features\n- Direct feedback from the Geekflare team on what you build\n\n## Who can apply\n\n- Developers, technical writers, creators and community organisers anywhere\n- No minimum number of followers\n- One project, tutorial, integration, video or workshop every 30 days, using Geekflare\n- When you share it publicly, you say that Geekflare provides your credits\n\n## How it works\n\nApply with the em",
+        "structured": {
+          "deadline": null,
+          "entry_cost": "free",
+          "location_and_eligibility": "Developers, technical writers, creators and community organisers anywhere",
+          "name": "Geekflare ambassador",
+          "reward": "50,000 credits every month while they stay active, for a 90-day pilot",
+          "status_evidence": null
+        },
+        "status": "ok",
+        "usage": {
+          "credits": 1,
+          "paid": false
+        }
+      },
+      {
+        "url": "https://docs.mistral.ai/resources/ambassadors",
+        "title": "Ambassador program | Mistral documentation",
+        "content": "- Welcome to the Mistral Ambassador program\n\n# Welcome to the Mistral Ambassador program\n\nAs our Mistral community continues to grow, we are looking for Mistral experts who are passionate about our models and offerings, and who are committed to giving back to the community and supporting fellow members\n\n## Meet our current Ambassadors\n\nBrowse the public ambassador directory by region, country, city, or name.\n\n![abdeslam-aourik.jpg](https://docs.mistral.ai/_next/image?url=%2Fmedias%2Ffile%2Fabdeslam-aourik.jpg&w=1920&q=75)\n\n![walter-morales.png](https://docs.mistral.ai/_next/image?url=%2Fmedias%2Ffile%2Fwalter-morales.png&w=1080&q=75)\n\n![nikhil-bhima.png](https://docs.mistral.ai/_next/image?u",
+        "structured": {
+          "deadline": null,
+          "entry_cost": null,
+          "location_and_eligibility": null,
+          "name": "Mistral Ambassador program",
+          "reward": "Free credits on Studio, feature preview / early access program, public recognition, VIP experience with early invites and access to events",
+          "status_evidence": "Applications are open on a rolling basis."
+        },
+        "status": "ok",
+        "usage": {
+          "credits": 1,
+          "paid": false
+        }
+      },
+      {
+        "url": "https://enter.converge.ai/ambassador",
+        "title": "Enter Ambassador Program - Build with AI, Grow with Us",
+        "content": "Now Accepting Applications\n\n# Build with Enter.Grow with us.\n\nThe Enter Ambassador Program is for builders who believe AI-native development is the future. And they want to help shape it from the front lines.\n\n![Enter editor, product interface example](https://enter.converge.ai/_enter_ambassador/brand/enter-editor.jpg)\n\nYour Role\n\n## How Ambassadors drive impact\n\nThere's no single playbook. You pick how you contribute. We'll back you up.\n\n1. ### Run Community Events\n\n   Host workshops, hackathons, office hours, or demo nights in your city. We'll help with budget, planning, and promotion to make sure they actually happen.\n2. ### Build & Share in Public\n\n   Ship projects using Enter, document ",
+        "structured": {
+          "deadline": null,
+          "entry_cost": null,
+          "location_and_eligibility": null,
+          "name": "Enter Ambassador Program",
+          "reward": "Early Feature Access, Enter Credits, Direct Access to the Enter Team, Event Funding, Official Ambassador Badge, Global Builder Network, Exclusive Merch & Goodies, Co-create with Enter",
+          "status_evidence": "Now Accepting Applications"
+        },
+        "status": "ok",
+        "usage": {
+          "credits": 1,
+          "paid": false
+        }
+      }
+    ]
+  },
+  "sample_note": "Real response; content fields longer than 1,200 characters were shortened for this sample. Original truncation flags and total_chars are unchanged."
+}

@@ -1,0 +1,84 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://api.keenable.ai/v1/search",
+    "body": {
+      "query": "developer ambassador program apply now paid worldwide",
+      "objective": "Find official pages for ambassador programs currently accepting applications, as of 29 December 2026. Each should be free to join, remote, and open to people worldwide, and should offer cash, tokens or credits. Prefer the program's own page rather than a list or article.",
+      "max_results": 10,
+      "snippet_max_length": 500,
+      "disable_cards": true,
+      "exclude_domains": [
+        "x.com",
+        "twitter.com",
+        "linkedin.com",
+        "instagram.com",
+        "tiktok.com",
+        "facebook.com"
+      ]
+    }
+  },
+  "status": 200,
+  "rate_limit_headers": {},
+  "response": {
+    "id": "srh_spor-about-ease-armor-pliant-seal-foam-ora",
+    "query": "developer ambassador program apply now paid worldwide",
+    "mode": "pro",
+    "results": [
+      {
+        "title": "Become a Context.dev Ambassador",
+        "url": "https://context.dev/ambassadors",
+        "snippet": "# Context.dev Ambassadors\nBuild with Context, share what you learn, and help other developers. Get 100,000 API credits a month during a 90-day pilot.\n\n## Apply\nJoin our first 100 ambassadors. Tell us about your work and what you’d build with Context.\n\nWho can apply?\nDevelopers, technical creators, and community organizers worldwide, subject to our service eligibility. There is no minimum follower count. We have 100 founding places and aim to respond within five business days.\n\nYou receive"
+      },
+      {
+        "title": "Geekflare Ambassador Program",
+        "url": "https://geekflare.com/ambassadors",
+        "snippet": "## What you get\n- 50,000 credits every 30 days while you are active, up to 150,000 over the pilot\n- Early access to new APIs and features\n- Direct feedback from the Geekflare team on what you build\n## Who can apply\n- Developers, technical writers, creators and community organisers anywhere\n- No minimum number of followers\n- One project, tutorial, integration, video or workshop every 30 days, using Geekflare\n- When you share it publicly, you say that Geekflare provides your credits\n## How it"
+      },
+      {
+        "title": "Developer Ambassador Program - Morpheus Labs. Pte Ltd",
+        "url": "https://morpheuslabs.io/developer-ambassador-program",
+        "snippet": "Everyone is welcome to join the\n\nWho can apply?\nAny individual who is 18 or older and passionate about low-code, AI, and building on the Morpheus Labs platform can apply to join the Developer Ambassador Program. Demonstrating an interest in creating or sharing technical content through blog posts, public speaking, or developer events is encouraged. The application process is open worldwide, welcoming and encouraging applicants from all regions, demographics, and underrepresented communities."
+      },
+      {
+        "title": "Cursor · Ambassadors",
+        "url": "https://prod.cursor.com/ambassadors",
+        "snippet": "Join us in shaping the future of development! Ambassadors empower the community that makes our ecosystem vibrant and collaborative.\n[Apply to be an Ambassador↗](https://anysphere.typeform.com/to/YreXrWZd)\n\n### Program benefits\n- Early access to new Cursor features (nightly builds)\n- Free Cursor credits for personal usage\n- Moderation powers in our forums to help us keep things productive and high quality\n- Special badge in the forum, showing you are in this program!\n- Funding to cover costs"
+      },
+      {
+        "title": "Ambassador program | Mistral documentation",
+        "url": "https://docs.mistral.ai/community",
+        "snippet": "## Apply to the team\nApplications are open on a rolling basis. If selected, you will be contacted to discuss next steps and possibly participate in an interview with additional questions. Our team will review each application continuously, evaluating candidates based on the following criteria.\nPassion\nGenuine passion for Mistral AI.\nExpertise\nKnowledge and experience in AI, machine learning, or a related field.\nMistral advocacy\nHas previously advocated for Mistral AI.\nCommitment"
+      },
+      {
+        "title": "Enter Ambassador Program - Build with AI, Grow with Us",
+        "url": "https://enter.converge.ai/ambassador?link_id=307",
+        "snippet": "The Enter Ambassador Program is for builders who believe AI-native development is the future — and want to help shape it from the front lines.\nNow Recruiting\n## Looking for the first Ambassador in your city\nWe're on the hunt for founding ambassadors in cities around the world. Be the first to represent Enter where you live — and help us build something from scratch.\n\n**Event Funding**We'll cover costs for community meetups, hackathons, and workshops you organize. Real budget, not pennies."
+      },
+      {
+        "title": "Claude Community Ambassadors",
+        "url": "http://claude.com/community/ambassadors",
+        "snippet": "200+ Ambassadors globally host Claude Community Events and help people build with Claude.\n\nWe read every application. Strong candidates get a short call with the team.\n\n###\nNo. The program is global and we actively prioritize geographic diversity. Multiple Ambassadors can operate in the same city.\n###\nThere’s no direct payment. You get monthly API credits, event funding, pre-release access, Builders Council participation, swag, and recognition from Anthropic."
+      },
+      {
+        "title": "Ambassador Program | Bleenk - Bleenk",
+        "url": "https://bleenk.app/en/ambassadors",
+        "snippet": "Are you passionate about AI-driven development? Join our global community of ambassadors. Share Bleenk with your network, support developers, and unlock exclusive financial rewards and access.\n\n### Recurring Commissions\nEarn 20% recurring cash commission on every referred customer for their first 12 months.\n### Complimentary Pro Access\nGet free Bleenk Pro or Team credits to build your own apps, run live demos, and test sandboxes.\n\nbleenk.app/apply\nalex@developer.com\nApply"
+      },
+      {
+        "title": "Build the future of intelligent computing.",
+        "url": "https://qualcomm.com/developer/qualcomm-ambassador-program.md",
+        "snippet": "#### Will Ambassadors be paid?\nSome Ambassador activities may include compensation, while others may be supported through non-cash benefits, equipment, mentorship, or other program resources. Compensation is not automatic and must be specified in the applicable Statement of Work.\nWhen compensation applies, payment is generally contingent on satisfactory completion and Qualcomm’s acceptance of the required deliverables, receipt of a correct invoice, and compliance with the agreement."
+      },
+      {
+        "title": "Introducing the Capy Ambassador program",
+        "url": "https://capy.ai/blog/capy-ambassadors",
+        "snippet": "and opening applications for 100 ambassadors globally. Ambassadors lead the\n\n## How to apply\nApplications are open to developers who build with Capy and want to help other developers use it, and the Capy team reviews every application.\nThe form asks for your name, email, company (optional), X or GitHub handle, city, and a few sentences about what you build and how you'd help other developers use Capy.\nApply at [capy.ai/ambassadors](https://capy.ai/ambassadors)."
+      }
+    ],
+    "usage": {
+      "credits": 1,
+      "paid": false
+    }
+  }
+}

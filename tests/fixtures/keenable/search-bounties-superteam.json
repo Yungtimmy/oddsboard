@@ -1,0 +1,85 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://api.keenable.ai/v1/search",
+    "body": {
+      "query": "open bounty USDC global January 2027",
+      "objective": "Find official pages for individual paid bounties or content and developer contests that are open now, on 29 December 2026, with deadlines after today. Each should be free to enter, fully remote, and open to participants worldwide. Prefer pages that state the cash reward and deadline.",
+      "site": "superteam.fun/earn",
+      "max_results": 10,
+      "snippet_max_length": 500,
+      "disable_cards": true,
+      "exclude_domains": [
+        "x.com",
+        "twitter.com",
+        "linkedin.com",
+        "instagram.com",
+        "tiktok.com",
+        "facebook.com"
+      ]
+    }
+  },
+  "status": 200,
+  "rate_limit_headers": {},
+  "response": {
+    "id": "srh_jam-tha-bars-reward-pliant-rud-aghan-dene",
+    "query": "open bounty USDC global January 2027",
+    "mode": "pro",
+    "results": [
+      {
+        "title": "Build Station: Winter Challenge | Race Updates | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
+        "snippet": "### **Rewards**\n- 5 Standout Race Updates: 100 USDC each.\n- 10 Builder Highlights: 50 USDC each.\n- Total: 1,000 USDC across 15 winners.\n\n### **Timeline\n***Proposed dates, pending confirmation:*\n- Opens: 10 December 2026.\n- Deadline: 19 January 2027, 11:59 PM Vietnam time (UTC+7).\n- Winners announced by: 22 January 2027."
+      },
+      {
+        "title": "Build the Solana Stablecoin Standard | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/build-the-solana-stablecoin-standard-bounty",
+        "snippet": "## Rewards\n🥇 1st - $2,500 USDC\n🥈 2nd - $1,500 USDC\n🥉 3rd - $1,000 USDC\n**Total Prize Pool:** $5,000 USDC\n\n**SSS-2** is for regulated stablecoins — USDC/USDT-class tokens where regulators expect on-chain blacklist enforcement and token seizure capabilities. Permanent delegate is needed here, and transfer hook checks every transfer against the blacklist — no gaps.\n\n**Eligibility:** Global"
+      },
+      {
+        "title": "The Raenest Global Bounty - Writing, Video & Animation Bounty | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation",
+        "snippet": "This bounty invites writers, video creators, and animators to create clear, insightful, and engaging content\n\n## **Prizes**\n**Total Prize Pool: $13,000 USDC**\n- 1st- $1,500\n- 2nd- $1,400\n- 3rd- $1,300\n- 4th- $1,200\n- 5th- $1,000\n- 20 Additional Eligible Participants: **$330** USDC each.\nThe top five creators will share** $6,400** USDC based on the quality and performance of their submissions.\nTwenty additional eligible participants will each receive** $330** USDC through random selection."
+      },
+      {
+        "title": "Account Dusting & Address Poisoning | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/account-dusting-and-address-poisoning",
+        "snippet": "Account dusting and address poisoning are both forms of transaction spam characterized by large volumes of low-value SOL transfers. This bounty invites researchers and developers to investigate the scope and mechanics of dusting and address poisoning on Solana—and to build open-source tools or APIs that detect them. The goal is to make it easier for wallets, explorers, and applications to filter malicious or misleading activity from transaction histories before it reaches end users.\n\n- $3,000"
+      },
+      {
+        "title": "TokenPocket Holiday Creator Challenge 🎁 | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+        "snippet": "| 150 USDC 1st 100 USDC 2nd 70 USDC 3rd 40 USDC 4th\n\nTokenPocket Holiday Creator Challenge\nSubmission deadline: January 4, 2027, at 23:59 (UTC+8)\nWinner announcement: January 8, 2027, at 15:00 (UTC+8)\n## About the Challenge\nTokenPocket is hosting a creator challenge for the Christmas and New Year season. Publish an original post or video explaining TokenPocket’s transfer features for a chance to share a 1,000 USDC prize pool across 30 winners.\n\n## Prize Pool — 1,000 USDC | 30 Winners"
+      },
+      {
+        "title": "Solana Forensic Analysis Tool | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/solana-forensic-analysis-tool",
+        "snippet": "The Solana ecosystem requires more advanced forensic analysis capabilities to support the growing needs of security researchers, investigators, and compliance teams. This bounty seeks the development of a comprehensive tool that enables precise tracking and visualization of on-chain fund movements. The ideal solution will provide sophisticated transaction flow mapping, detailed wallet analysis, and accurate entity identification across the Solana blockchain.\n\nTotal Prize Pool: 5,000 USDC\n- 1st"
+      },
+      {
+        "title": "Kazakhstan Solana Projects Spotlight — Content Bounty | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/kazakhstan-solana-projects-spotlight-content-bounty",
+        "snippet": "We’re launching a content bounty to **spotlight projects building in the Kazakhstan Solana ecosystem.**\n\n## **💰 Rewards**\n- 🥇 1st — 400 USDC\n- 🥈 2nd — 300 USDC\n- 🥉 3rd — 150 USDC\n- 🎖 Bonus pool — 100 USDC\n\nGlobal — anyone can participate"
+      },
+      {
+        "title": "Create a Bullish Twitter Thread on the Send Ecosystem | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/create-a-bullish-twitter-thread-on-the-send-ecosystem",
+        "snippet": "**Description**\nThe Send Ecosystem is growing rapidly, with multiple cutting-edge products, exciting partnerships, and integrations that set it apart in the crypto space. Your task is to create a **bullish, insightful Twitter thread** that highlights the Send ecosystem's innovations and partnerships while indirectly showcasing why the send ecosystem is undervalued at its current market cap.\n\n**Rewards**\nThe total prize pool for this bounty is 500 USD worth of SEND tokens.\n\nUSDC per prize)"
+      },
+      {
+        "title": "Raenest Video Content Bounty | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/raenest-video-content-bounty",
+        "snippet": "**Overview**\nRaenest is a global financial platform built for individuals and businesses to manage money without borders. With [Raenest](http://www.raenest.com), you can open multi-currency accounts (USD, GBP, EUR, USDC, USDT), send and receive international payments, grow your wealth with US Stock investments, access virtual and physical dollar cards and pay for services worldwide with ease.\nThis bounty invites video creators to produce clear, engaging and"
+      },
+      {
+        "title": "Solrouter: Ship With Encrypted AI | Superteam Earn",
+        "url": "https://superteam.fun/earn/listing/solrouter-ship-with-encrypted-ai",
+        "snippet": "on Solana. It's built for anything where the query itself is sensitive: trading strategies, portfolio research, competitive analysis, agent workflows with wallet access. The SDK and agent framework are live.\nThis bounty is looking for builders and creators who actually use SolRouter and come back with something real. That can be a working integration, a piece of content, a tutorial, or a demo. Format is open, but submissions that integrate the SDK or agent framework into something"
+      }
+    ],
+    "usage": {
+      "credits": 1,
+      "paid": false
+    }
+  }
+}

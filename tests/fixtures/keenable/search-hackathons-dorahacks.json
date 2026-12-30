@@ -1,0 +1,68 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://api.keenable.ai/v1/search",
+    "body": {
+      "query": "hackathon virtual submissions January 2027",
+      "objective": "Find official pages for individual hackathons that are open now, on 29 December 2026, with submission deadlines in January or February 2027. Each should be free to enter, fully online, and open to participants worldwide. Prefer pages that state the prize and deadline.",
+      "site": "dorahacks.io",
+      "acquired_after": "30d",
+      "max_results": 8,
+      "snippet_max_length": 500,
+      "disable_cards": true
+    }
+  },
+  "status": 200,
+  "rate_limit_headers": {},
+  "response": {
+    "id": "srh_rio-solo-kid-mand-pliant-carry-infra-rah",
+    "query": "hackathon virtual submissions January 2027",
+    "mode": "pro",
+    "results": [
+      {
+        "title": "Solieum - Solana Layer2 Testnet Builder Bounty | Hackathon | DoraHacks",
+        "url": "https://dorahacks.io/hackathon/solieum-testnet-bounty/detail",
+        "snippet": "# Solieum - Solana Layer2 Testnet Builder Bounty\nevent timeline (UTC-8)\nSubmission starts in 12 days\nUpcoming\nPre-registration\n2026/12/23 07:30\nSubmission\n2027/01/04 20:30\nDeadline\n2027/01/25 10:29\n\nDates\nSubmissions open 5 January 2027 and close 25 January 2027. Winners are announced on 1 February 2027."
+      },
+      {
+        "title": "VisionPsy Hackathon: Build Agents That See | Hackathon | DoraHacks",
+        "url": "https://dorahacks.io/hackathon/visionpsy/detail",
+        "snippet": "**11 to 17 January 2027 · Online · Submit on DoraHacks**\n\n# 📅 Key dates\n- **11 January · 12:00 UTC** · Submissions open.\n- **17 January · 16:00 UTC** · Registration and submissions close.\n- **18 to 19 January** · Planned judging.\n# 📦 What to submit\nSubmit your project on DoraHacks, even\n\n**By 20 January 2027** · Send the hackathon team a short report, receipts, verified attendance, links to the submitted projects and photos or videos taken with permission. Share attendance records privately."
+      },
+      {
+        "title": "GNSS 4 for Space Applications in Africa (G4-SAA) | Hackathon | DoraHacks",
+        "url": "https://dorahacks.io/hackathon/satnav/team",
+        "snippet": "Upcoming\nPre-registration\n2027/01/14 02:00\nSubmission\n2027/01/27 00:23\nDeadline\n2027/01/31 12:00\nVirtual"
+      },
+      {
+        "title": "Bytex Open-Source Trading Engine Hackathon | Hackathon | DoraHacks",
+        "url": "https://dorahacks.io/hackathon/bytex-trading-engine/detail",
+        "snippet": "# Bytex Open-Source Trading Engine Hackathon\nevent timeline (UTC-8)\nSubmission starts in 1 day\nUpcoming\nPre-registration\n2026/12/12 16:00\nSubmission\n2026/12/15 16:00\nDeadline\n2027/01/06 15:59\nVirtual"
+      },
+      {
+        "title": "RE{DEFINE} HACKATHON | Starknet | Hackathon | DoraHacks",
+        "url": "https://dorahacks.io/hackathon/redefine",
+        "snippet": "Re{define} Hackathon is a hackathon focused on two core narratives: Privacy and Bitcoin on Starknet.\n\n# Timeline\n- January 19: Registration opens\n- February 1: Hackathon starts\n- March 10 (11:59 PM UTC): Submissions deadline\n- March 11–25: Judging period\n- April 03: Winners announced"
+      },
+      {
+        "title": "LNMHacks 9.0 | Hackathon | DoraHacks",
+        "url": "https://dorahacks.io/hackathon/lnmhacks9/detail",
+        "snippet": "2026/12/16 02:30\nSubmission\n2027/01/21 22:30\nDeadline\n2027/01/23 22:30\nJaipur,\n\nEmbark on a coding adventure with LNM Hacks 9.0! Join this 72-hour innovation marathon on January 22-24, 2027, the flagship annual hackathon of the LNM Institute of Information Technology, Jaipur, India. Whether it's your first code or your hundredth, seize the opportunity to elevate your skills. Enter the world of LNM Hacks 9.0 where the path to improvement transforms into an exhilarating adventure."
+      },
+      {
+        "title": "San Francisco Agentic Commerce x402 Hackathon | Hackathon | DoraHacks",
+        "url": "https://dorahacks.io/hackathon/x402/tracks",
+        "snippet": "Submission period ended\nUpcoming\nPre-registration\n2026/01/29 08:51\nSubmission\n2026/02/11 09:00\nDeadline\n2026/02/13 23:59\nExtended\n2026/02/16 00:00\nVirtual\n\n### **Bonus bounties**\nTeams who leverage the Agent Commerce Protocol (ACP) SDK or launch agents on Virtuals would be eligible for **bonus bounties**. Details to be shared at the hackathon."
+      },
+      {
+        "title": "RegimeMCP | Buidls | DoraHacks",
+        "url": "https://dorahacks.io/build/53297/milestones",
+        "snippet": "crypto API, from the industry leader in crypto market data. Prices, market caps, exchange volumes, DEX pairs, derivatives and on-chain data across every major chain, all through one API that powers the biggest names in crypto. This hackathon is three weeks to build on it. Build something that runs on CMC data. A bot, a dashboard, an agent tool, a screener, a research assistant. Anything a real person would use. Every participant gets a FREE Startup tier plan for the duration of the event."
+      }
+    ],
+    "usage": {
+      "credits": 1,
+      "paid": false
+    }
+  }
+}

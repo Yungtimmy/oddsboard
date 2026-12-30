@@ -1,0 +1,85 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://api.keenable.ai/v1/search",
+    "body": {
+      "query": "online hackathon January 2027",
+      "objective": "Find official pages for individual hackathons that are open now, on 29 December 2026, with submission deadlines in January or February 2027. Each should be free to enter, fully online, and open to participants worldwide. Prefer pages that state the prize and deadline.",
+      "site": "devpost.com",
+      "max_results": 10,
+      "snippet_max_length": 500,
+      "disable_cards": true,
+      "exclude_domains": [
+        "x.com",
+        "twitter.com",
+        "linkedin.com",
+        "instagram.com",
+        "tiktok.com",
+        "facebook.com"
+      ]
+    }
+  },
+  "status": 200,
+  "rate_limit_headers": {},
+  "response": {
+    "id": "srh_boro-hose-rate-audit-plex-chef-agen-depth",
+    "query": "online hackathon January 2027",
+    "mode": "pro",
+    "results": [
+      {
+        "title": "SunnyHacks Jan 2027",
+        "url": "https://sunnyhacks-jan-2027.devpost.com",
+        "snippet": "that helps people actually follow through.** An app, a website, an AI agent, a game, a hardware hack, a data project. The format is up to you. It just has to help someone start something new.\n\n#### How it works\n- **Jan 25, 2027 (9:00 AM PT):** Kickoff. Pick your idea, find a team (or go solo) and start building.\n- **Jan 31, 2027 (11:45 PM PT):** Submissions due on Devpost.\n- **Feb 1 to 10:** Judging. **Feb 12:** Winners announced.\nOnline, free, work whenever you want. Solo or teams of up to 4."
+      },
+      {
+        "title": "HackOut! 2027",
+        "url": "https://hackout-branchout.devpost.com",
+        "snippet": "before January 1 are not eligible, and solo entries are not accepted: every entry must be a team of 2 to 4 students.\n####\n#### About the challenge\nHackOut! 2027 is a free, fully online hackathon for high school students worldwide, hosted by BranchOut! Veritas Education Leaders, a nonprofit dedicated to STEM education. From January 1 to January 31, 2027, teams of 2 to 4 students have a full month to turn an idea into a working app, website, or other software tool, solving a real-world problem."
+      },
+      {
+        "title": "InnovArt 2027: Art and Technology Hack Day",
+        "url": "https://innovart2027.devpost.com/?ref_feature=challenge&ref_medium=similar-hackathons",
+        "snippet": "12pm on January 2\n\n#### Project Work\nInnovArt is a “flexible” online hackathon. You can work on your project at any time before the deadline.\n#### Project Submission\nComplete **ALL of the following 3 requirements:**\n1. Submit your project to Devpost by **12pm on January 2, 2027 (Sat), EST**.\n2. Register your project presentation through the designated Google Form by **12pm on January 2, 2027 (Sat), EST**.\n3. Deliver a project presentation online on **January 3, 2027 (Sun), EST**."
+      },
+      {
+        "title": "FrostByte",
+        "url": "https://frost-byte.devpost.com/rules",
+        "snippet": "#### Dates\nHacking runs January 2, 2027, 10:00 AM Pacific through January 16, 2027, 11:45 PM Pacific. Judging runs January 17–18, and winners are announced January 18.\n#### Eligibility\nOpen to students in grades 6–12 from anywhere in the world. Participants under 18 need a parent or guardian's permission. Teams of up to 4, or build solo. Entry is free.\n#### Project and Submission Requirements\n- All code must be written during the event. Open-source libraries and APIs are allowed.\n- AI tools"
+      },
+      {
+        "title": "checkpoint 1 — games for good",
+        "url": "https://checkpoint-1.devpost.com/?ref_feature=challenge&ref_medium=discover",
+        "snippet": "can make.\nThis is [Checkpoint 01,](https://one.checkpointhacks.org/) and the theme is **Games For Good**.\n\nCheckpoint 01 runs from **Friday 8 January to Sunday 10 January, 2027**. It's free, fully online, and open to anyone aged 13–18 anywhere in the world.\n\n**3. Come to kickoff.** Friday 8 January, 7:00 PM ICT via Google Meet. We'll walk through the theme, explain how judging works, and help people find teams in voice chat. It's recorded and posted within the hour if you can't make it live."
+      },
+      {
+        "title": "Innovation AI",
+        "url": "https://innovation-ai.devpost.com",
+        "snippet": "Innovation AI is a global, week-long online hackathon hosted by **Butt Networks** (Jan 15 – 22, 2027). Over seven days, builders turn raw ideas into working, AI-powered products—from autonomous agents and developer tools to consumer web and mobile apps.\n\nInnovation AI is a global, week-long online hackathon hosted by **Butt Networks** (Jan 15 – 22, 2027). Over seven days, builders turn raw ideas into working, AI-powered products—from autonomous agents and developer tools to consumer web and"
+      },
+      {
+        "title": "Cosmo Hacks 2026",
+        "url": "https://cosmohacks.devpost.com/?ref_content=default&ref_feature=challenge&ref_medium=portfolio",
+        "snippet": "Cosmo Hacks is a free online hackathon for students ages 13 and up. Build an app, game, website or tool that solves a problem for students, schools or local communities. Beginners are welcome.\n**Register and submit by January 18, 2027 at 4 PM CST.** Build solo or with up to three teammates in your division. Join [Discord](https://discord.gg/Xu6UKtPYjB) for teammates, mentors and support.\n\n**Submit on Devpost by January 18, 2027 at 4 PM CST.** Workshop forms and recording takeaways are due at"
+      },
+      {
+        "title": "Twilio Voice AI Hackathon",
+        "url": "https://twilio.devpost.com",
+        "snippet": "##### The Hackathon Period Begins December 1, 2026 at 9:00 AM PT / 12:00 PM ET and ends January 25, 2027 at 5:00 PM PT / 8:00 PM ET.\n##### Winner Announcement: Winners will be announced on February 19, 2027 @2pm PT via Devpost Email. Selected winners must respond and claim their prize within ten business days or the prize may be forfeited."
+      },
+      {
+        "title": "AI for Human Impact: A Global BASIS Hackathon",
+        "url": "https://basisglobalhackathon.devpost.com/?watch=20261201",
+        "snippet": "#### Key dates (Pacific Time)\n- **Nov 22, 2026:** Registration opens\n- **Jan 16, 2027:** Registration closes\n- **Feb 6–12, 2027:** Build week\n- **Feb 12, 2027, midnight PT (end of day):** Submission deadline\n- **Feb 13–19, 2027:** Judging\n- **Feb 20, 2027:** Winners announced\nA student-led event organized by BASIS students, in collaboration with the Stanford-affiliated Network for K-12 Neurodiversity Education and Advocacy (NNEA). Hosted by **BASIS Independent Silicon Valley**, with"
+      },
+      {
+        "title": "Playzy Games Hackathon",
+        "url": "https://playzy-games-hackathon.devpost.com/rules",
+        "snippet": "#### Dates\n- Hacking starts: 29 January 2027, 10:30 AM IST\n- Submission deadline: 4 February 2027, 11:45 PM IST\n- Winners announced: 15 February 2027, 5:00 PM IST\n#### Eligibility\n- Open to students of a recognized educational institution, aged 13 or above.\n- Participants who are under the legal age of majority where they live must have permission from a parent or guardian.\n- Open to all countries and territories except Devpost's standard exceptions.\n- Companies and professional organizations"
+      }
+    ],
+    "usage": {
+      "credits": 1,
+      "paid": false
+    }
+  }
+}

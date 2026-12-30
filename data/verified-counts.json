@@ -1,0 +1,105 @@
+[
+  {
+    "url": "https://machineage.devpost.com/",
+    "count": 523,
+    "countLabel": "registrations",
+    "countSource": "public-api",
+    "format": "remote",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "Devpost public API registrations_count; displayed_location Online"
+  },
+  {
+    "url": "https://twilio.devpost.com/",
+    "count": 9573,
+    "countLabel": "registrations",
+    "countSource": "public-api",
+    "format": "remote",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "Devpost public API registrations_count; displayed_location Online"
+  },
+  {
+    "url": "https://cognizant-agenticweb.devpost.com/",
+    "count": 10639,
+    "countLabel": "registrations",
+    "countSource": "public-api",
+    "format": "remote",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "Devpost public API registrations_count; displayed_location Online"
+  },
+  {
+    "url": "https://cloud9.devpost.com/",
+    "count": 6984,
+    "countLabel": "registrations",
+    "countSource": "public-api",
+    "format": "remote",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "Devpost public API registrations_count; displayed_location Online"
+  },
+  {
+    "url": "https://dorahacks.io/hackathon/visionpsy/detail",
+    "count": 539,
+    "countLabel": "hackers",
+    "countSource": "public-page",
+    "format": "remote",
+    "observedAt": "2026-12-29T22:11:00.000Z",
+    "note": "DoraHacks page shows Hackers 539 and Virtual"
+  },
+  {
+    "url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+    "count": 952,
+    "countLabel": "submissions",
+    "countSource": "public-api",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "Superteam Earn API _count.Submission and listing page both show 952 submissions"
+  },
+  {
+    "url": "https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates",
+    "count": 227,
+    "countLabel": "submissions",
+    "countSource": "public-api",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "Superteam Earn API and listing page show 227 submissions"
+  },
+  {
+    "url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+    "count": 1292,
+    "countLabel": "participants",
+    "countSource": "public-page",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "HackQuest page JSON participants 1292"
+  },
+  {
+    "url": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+    "count": 474,
+    "countLabel": "participants",
+    "countSource": "public-page",
+    "format": "remote",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "HackQuest page JSON participants 474; listing name says Online"
+  },
+  {
+    "url": "https://www.hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon",
+    "count": 939,
+    "countLabel": "participants",
+    "countSource": "public-page",
+    "format": "remote",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "HackQuest page JSON participants 939 and ONLINE"
+  },
+  {
+    "url": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/",
+    "count": 652,
+    "countLabel": "participants",
+    "countSource": "public-page",
+    "observedAt": "2026-12-29T22:20:00.000Z",
+    "note": "TAIKAI page shows 652 Participants"
+  },
+  {
+    "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam",
+    "count": 12718,
+    "countLabel": "entrants",
+    "countSource": "public-page",
+    "observedAt": "2026-12-29T22:40:00.000Z",
+    "note": "Public Kaggle competition page showed 12,718 Entrants. The same URL returned 404 to the second Firecrawl run and 200 on a later public fetch."
+  }
+]

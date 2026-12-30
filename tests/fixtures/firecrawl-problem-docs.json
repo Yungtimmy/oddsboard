@@ -1,0 +1,300 @@
+[
+  {
+    "json": {
+      "name": "Elysium Precompiles Hackathon",
+      "region": null,
+      "organizer": null,
+      "prize_text": "over $100,000 in prizes",
+      "deadline_iso": "2027-02-04T23:59:00",
+      "entrant_count": null,
+      "cash_usd_total": null,
+      "deadline_rolling": null,
+      "entrant_count_label": null
+    },
+    "metadata": {
+      "sourceURL": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon/",
+      "url": "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-29T04:19:42.354Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "MACHINE AGE",
+      "region": "worldwide",
+      "organizer": "Paramam",
+      "prize_text": "$10,000+ in prizes\n\n+ other prizes\n\n###### First Place \u2013 Grand Champion\n\n$5,000 in cash\n\n###### Second Place\n\n$3,000 in cash\n\n###### Third Place\n\n$2,000 in cash",
+      "deadline_iso": "2027-03-31T00:00:00Z",
+      "entrant_count": 480,
+      "cash_usd_total": 10000,
+      "deadline_rolling": null,
+      "entrant_count_label": "participants"
+    },
+    "metadata": {
+      "sourceURL": "https://machineage.devpost.com/",
+      "url": "https://machineage.devpost.com/",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-28T13:49:32.104Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "2026 Bittensor Global Hackathon",
+      "region": "worldwide",
+      "organizer": "Federation",
+      "prize_text": "$17,000 total prize pool",
+      "deadline_iso": "2027-01-19T15:59:00+08:00",
+      "entrant_count": 939,
+      "cash_usd_total": 17000,
+      "deadline_rolling": null,
+      "entrant_count_label": "Participants"
+    },
+    "metadata": {
+      "sourceURL": "https://www.hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon",
+      "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+      "statusCode": 200,
+      "cacheState": "miss",
+      "cachedAt": null,
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "VisionPsy Hackathon: Build Agents That See",
+      "region": null,
+      "organizer": "Tether",
+      "prize_text": "**2,750 USDT in builder prizes.** The prize pool on DoraHacks covers the three winning projects and the Community Reach award.\n\nAll three tracks compete for the same three places.\n\n- **First place** \u00b7 1,250 USDT\n- **Second place** \u00b7 750 USDT\n- **Third place** \u00b7 500 USDT\n\n**Community Reach \u00b7 250 USDT** \u00b7 One project from any track can win. To enter, share a public link showing someone trying your project, building on it or giving feedback. Tell us what you learned.",
+      "deadline_iso": "2027-01-17T11:00:00Z",
+      "entrant_count": 527,
+      "cash_usd_total": 2750,
+      "deadline_rolling": false,
+      "entrant_count_label": "hackers"
+    },
+    "metadata": {
+      "sourceURL": "https://dorahacks.io/hackathon/visionpsy/detail",
+      "url": "https://dorahacks.io/hackathon/visionpsy/detail",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-29T15:43:39.247Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "Colosseum Eternal",
+      "region": null,
+      "organizer": "Colosseum",
+      "prize_text": "$25,000 non-dilutive prize granted to the most innovative submission in each semi-annual round.",
+      "deadline_iso": null,
+      "entrant_count": 418,
+      "cash_usd_total": 250000,
+      "deadline_rolling": true,
+      "entrant_count_label": "builders in the arena"
+    },
+    "metadata": {
+      "sourceURL": "https://www.colosseum.com/eternal",
+      "url": "https://colosseum.com/eternal",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-28T16:41:55.654Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "The CoinStats API Hackathon",
+      "region": null,
+      "organizer": null,
+      "prize_text": "$50K across 4 tracks, one winner each\n- Every track winner: $500 in USDC + 1 year of the CoinStats API Business plan\n- Business plan: 80M credits a month and 100 requests/sec, worth $11,988 a year",
+      "deadline_iso": "2027-02-15T23:59:00Z",
+      "entrant_count": null,
+      "cash_usd_total": 50000,
+      "deadline_rolling": false,
+      "entrant_count_label": null
+    },
+    "metadata": {
+      "sourceURL": "https://coinstats.app/api/hackathon/",
+      "url": "https://coinstats.app/api/hackathon/",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-29T02:52:09.820Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "ContextCon - Remember Everything",
+      "region": "worldwide",
+      "organizer": "Yugabyte",
+      "prize_text": "Total prize pool $-937,850\nFive awards, open to every theme. Solo builders and teams compete for the same prizes.\n- Grand prize $4,000\n- Runner-up $2,500\n- Second runner-up $1,500\n- Best use of shared memory $1,000\n- People\u2019s choice $1,000",
+      "deadline_iso": "2027-01-17T09:30:00-08:00",
+      "entrant_count": null,
+      "cash_usd_total": -937850,
+      "deadline_rolling": false,
+      "entrant_count_label": "teams"
+    },
+    "metadata": {
+      "sourceURL": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+      "url": "https://www.hackerearth.com/lp/challenges/contextcon",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-29T09:49:52.391Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "Greenlight Competition",
+      "organizer": "Cascade Studio",
+      "bounty_type": "Video",
+      "reward_text": "$100,000 in prizes",
+      "shared_pool": null,
+      "deadline_iso": null,
+      "cash_usd_total": 100000,
+      "deadline_rolling": null,
+      "submission_count": null
+    },
+    "metadata": {
+      "sourceURL": "https://cascadestudio.ai/competition",
+      "url": "https://cascadestudio.ai/competition",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-28T14:33:30.840Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "TokenPocket Holiday Creator Challenge",
+      "organizer": "TokenPocket_TP",
+      "bounty_type": "Content",
+      "reward_text": "1,000 USDC | 30 Winners",
+      "shared_pool": true,
+      "deadline_iso": "2027-01-04T23:59:00+08:00",
+      "cash_usd_total": 1000,
+      "deadline_rolling": false,
+      "submission_count": 940
+    },
+    "metadata": {
+      "sourceURL": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge",
+      "url": "https://superteam.fun/earn/listing/tokenpocket-holiday-creator-challenge/",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-29T17:07:48.543Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "Chroma Awards",
+      "organizer": "ElevenLabs",
+      "bounty_type": "AI",
+      "reward_text": "$3M+ in Credits and $700K+ in Cash",
+      "shared_pool": null,
+      "deadline_iso": null,
+      "cash_usd_total": 700000,
+      "deadline_rolling": true,
+      "submission_count": 6500
+    },
+    "metadata": {
+      "sourceURL": "https://www.chromaawards.com/",
+      "url": "https://chromaawards.com/",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-29T19:39:41.322Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": null,
+      "company": null,
+      "category": null,
+      "apply_url": null,
+      "pay_types": null,
+      "pay_summary": null,
+      "deadline_iso": null,
+      "requirements": null,
+      "deadline_rolling": null
+    },
+    "metadata": {
+      "sourceURL": "https://calen.finance/ambassadors/apply",
+      "url": "https://calen.finance/ambassadors/apply",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-28T01:36:33.729Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "ComputeSDK Ambassador Program",
+      "company": "ComputeSDK",
+      "category": "Ambassador Program",
+      "apply_url": "https://x.com/computesdk",
+      "pay_types": [
+        "Credits"
+      ],
+      "pay_summary": "Get $100 in credits to build on any sandbox, and more as your posts get seen.",
+      "deadline_iso": "",
+      "requirements": "Create an account at computesdk.com/signup and message @computesdk on X.",
+      "deadline_rolling": true
+    },
+    "metadata": {
+      "sourceURL": "https://www.computesdk.com/ambassadors",
+      "url": "https://www.computesdk.com/ambassadors",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-29T16:59:14.835Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": "Context.dev Ambassadors",
+      "company": "Context.dev",
+      "category": null,
+      "apply_url": "https://www.context.dev/ambassadors#apply",
+      "pay_types": [
+        "Credits"
+      ],
+      "pay_summary": "Get 100,000 API credits a month during a 90-day pilot.",
+      "deadline_iso": null,
+      "requirements": "Developers, technical creators, and community organizers worldwide, subject to our service eligibility. There is no minimum follower count.",
+      "deadline_rolling": true
+    },
+    "metadata": {
+      "sourceURL": "https://www.context.dev/ambassadors",
+      "url": "https://www.context.dev/ambassadors",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-29T16:59:11.174Z",
+      "creditsUsed": 5
+    }
+  },
+  {
+    "json": {
+      "name": null,
+      "company": null,
+      "category": null,
+      "apply_url": null,
+      "pay_types": null,
+      "pay_summary": null,
+      "deadline_iso": null,
+      "requirements": null,
+      "deadline_rolling": null
+    },
+    "metadata": {
+      "sourceURL": "https://cyfrin.typeform.com/ambassadors",
+      "url": "https://cyfrin.typeform.com/ambassadors?typeform-source=www.google.com",
+      "statusCode": 200,
+      "cacheState": "hit",
+      "cachedAt": "2026-12-29T17:31:56.915Z",
+      "creditsUsed": 5
+    }
+  }
+]
